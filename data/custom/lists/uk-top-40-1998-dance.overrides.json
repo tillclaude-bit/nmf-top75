@@ -5,9 +5,9 @@
   "title": "Volume 1"
  },
  "Smokin Beats feat. Lyn Eden - Dreams": {
-  "query": "Dreams Smokin Beats",
-  "artist": "Smokin Beats",
-  "title": "Dreams"
+  "ids": [
+   "1LqS7Hr2A9PclErBnqJcTT"
+  ]
  },
  "Wildchild - Renegade Master 98": {
   "query": "Renegade Master 98 Wildchild",
@@ -15,14 +15,14 @@
   "title": "Renegade Master 98"
  },
  "S-J - I Feel Divine": {
-  "query": "I Feel Divine S-J",
-  "artist": "S-J",
-  "title": "I Feel Divine"
+  "ids": [
+   "3MOm8Gy5vRSkmFdqVNQotK"
+  ]
  },
  "Somore feat. Damon Trueitt - I Refuse (What You Want)": {
-  "query": "I Refuse Somore",
-  "artist": "Somore",
-  "title": "I Refuse"
+  "ids": [
+   "6X00moMegr2nwytMZbiD5P"
+  ]
  },
  "Juliet Roberts - Free Love 98": {
   "query": "Free Love 98 Juliet Roberts",
@@ -213,5 +213,115 @@
   "query": "Dancing Baby Trubble",
   "artist": "Trubble",
   "title": "Dancing Baby"
+ },
+ "Propellerheads & Shirley Bassey - History Repeating": {
+  "ids": [
+   "05mdiAnALU200LER7TId7R"
+  ]
+ },
+ "Gala - Let a Boy Cry": {
+  "ids": [
+   "1dyxdZ8ev4mb02KJVmkY1i"
+  ]
+ },
+ "PF Project feat. Ewan McGregor - Choose Life": {
+  "ids": [
+   "3ieiClXnS99ctYrUSeZPGu"
+  ]
+ },
+ "David Holmes - Don't Die Just Yet": {
+  "ids": [
+   "7i3H4FhCGq3kMwhRnwDe6J"
+  ]
+ },
+ "The Brand New Heavies - Shelter": {
+  "ids": [
+   "4pnIpgRDUl0pT643QuhFWu"
+  ]
+ },
+ "BT - Flaming June": {
+  "ids": [
+   "6ZZWPbjlTjLrVnoMljlrMB"
+  ]
+ },
+ "Mase - Feel So Good": {
+  "ids": [
+   "0jyyCvDkMCEza2SpBSvllh"
+  ]
+ },
+ "Lutricia McNeal - Ain't That Just the Way": {
+  "ids": [
+   "4uvX0lkoA842kD7HQQ2kzA"
+  ]
+ },
+ "Warren G feat. Sissel - Prince Igor": {
+  "ids": [
+   "2LztWxB6LAJGcelKFhqJpu"
+  ]
+ },
+ "Allure - All Cried Out": {
+  "ids": [
+   "3Vqi9EyGo1G38Klj6vt4bM"
+  ]
+ },
+ "Aqua - Barbie Girl": {
+  "ids": [
+   "5ZrDlcxIDZyjOzHdYW1ydr"
+  ]
+ },
+ "Family Stand - Ghetto Heaven": {
+  "ids": [
+   "5IWTU8nUXije7sIAp7aXHU"
+  ]
+ },
+ "Clock - That's the Way (I Like It)": {
+  "ids": [
+   "7kXXWwdMyZh7WcEVH6pzBV"
+  ]
+ },
+ "Bamboo - Bamboogie": {
+  "ids": [
+   "2VTWk3XobgF3hsuGFhGIr1"
+  ]
+ },
+ "Snoop Dogg - Tha Doggfather": {
+  "ids": [
+   "0aPcMDBH8CTTF4xMjspfAi"
+  ]
+ },
+ "Ultra Nate - Free": {
+  "ids": [
+   "1VzciSKiB4NFeWiiri3x1R"
+  ]
+ },
+ "Kaleef - Sands of Time": {
+  "ids": [
+   "0A3foKU34ESY5Rx21J87rM"
+  ]
+ },
+ "Goldie - Temper Temper": {
+  "ids": [
+   "0h1Nlyadh3DlHViYPpq0ay"
+  ]
+ },
+ "Heartists - Belo Horizonti": {
+  "ids": [
+   "5p7IYximgR3wit0A1s5p0i"
+  ]
+ },
+ "ETA - Casual Sub (Burning Spear)": {
+  "ids": [
+   "5BioGBRbChHwLMTR4XyR2y"
+  ]
+ },
+ "Byron Stingily - You Make me Feel (Mighty Real)": {
+  "ids": [
+   "5O0HcCx6rSi0ejooSiwsfl"
+  ]
+ },
+ "Usher - You Make Me Wanna...": {
+  "ids": [
+   "47TqCCnEliDp8NRDyIQoQq"
+  ]
  }
 }
