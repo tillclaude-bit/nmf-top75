@@ -30,9 +30,9 @@
   "title": "Free Love 98"
  },
  "De'Lacy - Hideaway 1998": {
-  "query": "Hideaway 1998 De'Lacy",
-  "artist": "De'Lacy",
-  "title": "Hideaway 1998"
+  "ids": [
+   "2UR8Vu0w1aJQe8zcuvPQKH"
+  ]
  },
  "B.B.E. - Desire": {
   "query": "Desire B.B.E.",
@@ -50,9 +50,9 @@
   "title": "Tha Horns of Jericho"
  },
  "Milk Incorporated - Good Enough (La Vache)": {
-  "query": "Good Enough Milk Incorporated",
-  "artist": "Milk Incorporated",
-  "title": "Good Enough"
+  "ids": [
+   "3CbQoSZWg7WKMpRBjcbXfV"
+  ]
  },
  "Martha Wash feat. RuPaul - It's Raining Men... the Sequel": {
   "query": "It's Raining Men... the Sequel Martha Wash",
@@ -322,6 +322,71 @@
  "Usher - You Make Me Wanna...": {
   "ids": [
    "47TqCCnEliDp8NRDyIQoQq"
+  ]
+ },
+ "Ruff Driverz - Don't Stop": {
+  "ids": [
+   "6clpxzf5jhcPfFV88TsyG3"
+  ]
+ },
+ "Freestylers feat. Tenor Fly - B-Boy Stance": {
+  "ids": [
+   "5KKnajooYO8HgLfZk93AhM"
+  ]
+ },
+ "CeCe Peniston - Somebody Else's Guy": {
+  "ids": [
+   "1pHb7BIXVQmXjZRJwluElQ"
+  ]
+ },
+ "Saint Etienne - Sylvie": {
+  "ids": [
+   "0O1tQuU5FNz77pPQSILKx4"
+  ]
+ },
+ "Aqua - Doctor Jones": {
+  "ids": [
+   "6EBDmMZBQkWrj7jWlGhFU1"
+  ]
+ },
+ "Da Hool - Meet Her at the Love Parade": {
+  "ids": [
+   "6saVtRS5QgtI10UK0j8Lft"
+  ]
+ },
+ "Air - Sexy Boy": {
+  "ids": [
+   "5T47JKTs77hoBi4HChzKQr"
+  ]
+ },
+ "DJ Quicksilver - Planet Love": {
+  "ids": [
+   "6bhVG8d73qBK5wGojzvyrw"
+  ]
+ },
+ "Camisra - Let me Show You": {
+  "ids": [
+   "1HmwLdQNC8SytrinUDPsn8"
+  ]
+ },
+ "Dust Junkys - What Time Is It?": {
+  "ids": [
+   "12iPGuvCA6BAmzfAIrUtZa"
+  ]
+ },
+ "Sandy B - Make the World Go Round": {
+  "ids": [
+   "3suUyj7jumc7N0sxNfsdPe"
+  ]
+ },
+ "Rest Assured - Treat Infamy": {
+  "ids": [
+   "5wMzFzcrFmYf9bI6kBTCew"
+  ]
+ },
+ "Cornershop - Brimful of Asha": {
+  "ids": [
+   "3gWZ8TJ6oIpJWQBfrUOksW"
   ]
  }
 }
