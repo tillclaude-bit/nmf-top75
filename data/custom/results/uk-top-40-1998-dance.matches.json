@@ -46,7 +46,29 @@
   {
    "input": "Industry Standard - Volume 1 (What You Want What You Need)",
    "match": null,
-   "ov": "null"
+   "ov": "{\"artist\": \"Industry Standard\", \"query\": \"Volume 1 Industry Standard\", \"title\": \"Volume 1\"}",
+   "candidates": [
+    "Industry Standard / Matt Large [Bodega] (single) 0qWmI0VEUzGO6G1ZNKahe5",
+    "Industry Standard - Part 1 / Int3rpret [Variety Pack Volume 1] (album) 5KfPtK68Ii8TM14xJN7B0g",
+    "Industry Standard - Part 2 / Int3rpret [Variety Pack Volume 1] (album) 18WubRNgzvCspziiMMge8J",
+    "Industry Standard - Part 3 / Int3rpret [Variety Pack Volume 1] (album) 0DaXH654IrhHlB8NOtjbBl",
+    "Industriestandard / BBou [Grod schey is] (album) 2EhrLAWCx7oxet66C6fWQ1",
+    "The Industry - Let's Talk, Pt. 4 / mostafa ryad [The Industry - Let's Talk] (album) 2druUsV56qFMMTwlptOEcM",
+    "PEOPLE BORN ON APRIL 14TH / Kingsley O [PEOPLE BORN ON APRIL 14TH] (single) 4KQjhpzA2GkdMIGkcUXbxh",
+    "Creative Luxury 2 (Freestyle) / aroomfullofmirrors [Creative Luxury 2 (Freestyle)] (single) 3mdYffy3GLyysx05Xwzi0P",
+    "PARKLAND / Trevond Michaels [Rapture] (album) 7nTwm7XaqFezLsvmPU9f1X",
+    "The Blueprint (Volume 3) / Dustinnope [Dustinnope Volume 3] (album) 64X1mmh2uGom5aXUtMAuYn",
+    "Industry Standard / Matt Large [Bodega] (single) 0qWmI0VEUzGO6G1ZNKahe5",
+    "Industry Standard - Part 1 / Int3rpret [Variety Pack Volume 1] (album) 5KfPtK68Ii8TM14xJN7B0g",
+    "Industry Standard - Part 2 / Int3rpret [Variety Pack Volume 1] (album) 18WubRNgzvCspziiMMge8J",
+    "Industry Standard - Part 3 / Int3rpret [Variety Pack Volume 1] (album) 0DaXH654IrhHlB8NOtjbBl",
+    "Industriestandard / BBou [Grod schey is] (album) 2EhrLAWCx7oxet66C6fWQ1",
+    "The Industry - Let's Talk, Pt. 4 / mostafa ryad [The Industry - Let's Talk] (album) 2druUsV56qFMMTwlptOEcM",
+    "PEOPLE BORN ON APRIL 14TH / Kingsley O [PEOPLE BORN ON APRIL 14TH] (single) 4KQjhpzA2GkdMIGkcUXbxh",
+    "The Blueprint (Volume 3) / Dustinnope [Dustinnope Volume 3] (album) 64X1mmh2uGom5aXUtMAuYn",
+    "Creative Luxury 2 (Freestyle) / aroomfullofmirrors [Creative Luxury 2 (Freestyle)] (single) 3mdYffy3GLyysx05Xwzi0P",
+    "PARKLAND / Trevond Michaels [Rapture] (album) 7nTwm7XaqFezLsvmPU9f1X"
+   ]
   },
   {
    "input": "David Holmes - Don't Die Just Yet",
@@ -115,18 +137,57 @@
   },
   {
    "input": "Smokin Beats feat. Lyn Eden - Dreams",
-   "match": null,
-   "ov": "null"
+   "match": {
+    "id": "1LqS7Hr2A9PclErBnqJcTT",
+    "title": "Dreams",
+    "artists": [
+     "Smokin Beats",
+     "Lyn Eden"
+    ],
+    "album": "Dreams",
+    "score": 98
+   },
+   "ov": "{\"artist\": \"Smokin Beats\", \"query\": \"Dreams Smokin Beats\", \"title\": \"Dreams\"}"
   },
   {
    "input": "Clock - That's the Way (I Like It)",
-   "match": null,
-   "ov": "null"
+   "match": {
+    "id": "0ofxqK4fPJHR7pmCzcYzAr",
+    "title": "Get Down Tonight / That's the Way",
+    "artists": [
+     "Five O'Clock Shadow"
+    ],
+    "album": "So There",
+    "score": 98
+   },
+   "ov": "{\"artist\": \"Clock\", \"query\": \"Clock That's the Way I Like It\", \"title\": \"That's the Way\"}"
   },
   {
    "input": "Wildchild - Renegade Master 98",
    "match": null,
-   "ov": "null"
+   "ov": "{\"artist\": \"Wildchild\", \"query\": \"Renegade Master 98 Wildchild\", \"title\": \"Renegade Master 98\"}",
+   "candidates": [
+    "Renegade Master 98 (In the Style of Wildchild) [Karaoke Version] / Ameritz Digital Karaoke [Renegade Master 98 (In the Style of Wildchild) [Karaoke Version] - Single] (single) 66SNKGwXNlcyRSS17PPVoE",
+    "Renegade Master - Radio Edit / Wildchild [Electrónica Vieja: Éxitos] (compilation) 5XPBlxyfQJmnl8L2HnrjV3",
+    "Renegade Master 98 (made popular by Wildchild) [backing version] / Party Tyme [Dance & Disco Hits 8 - Party Tyme (Backing Versions)] (compilation) 2p19XWBa4Ysdh2p19uaeqL",
+    "Renegade Master 98 (In the Style of Wildchild) [Karaoke Version] / Ameritz Audio Karaoke [Renegade Master 98 (In the Style of Wildchild) [Karaoke Version] - Single] (single) 7ICi1Xb2JT4T5Np683KGkQ",
+    "Renegade Master '98 (In the Style of Wildchild) [Karaoke Version] / Ameritz - Karaoke [Karaoke - Dance and Disco Vol. 37] (album) 1DNU67eQ1gQHLwsElmMzId",
+    "Renegade Master '98 (Karaoke-Version) As Made Famous By: Wildchild / Studio Group [Karaoke Dance: Sexy Eyes] (album) 56Whx9k7WdxneU8jK7fGDO",
+    "Renegade Master 98 (In the Style of Wildchild) [Karaoke Version] / Ameritz Audio Karaoke [Ameritz Karaoke Gold - Hip Hop, Vol. 2] (album) 4aBbWmIfzCAI4q3K8ns6dB",
+    "Renegade Master / Skytech, The M [Renegade Master] (single) 7cBn2YVWsQFR2R1BV7swyB",
+    "Renegade Master / Radical Redemption [Resurrexion] (album) 1stx3Kz1nhvlo0fcd300Oo",
+    "Renewal / Amos Stovall [Renewal] (single) 0ZkzjDOIBXYJQTmETURpA4",
+    "Renegade Master 98 (In the Style of Wildchild) [Karaoke Version] / Ameritz Digital Karaoke [Renegade Master 98 (In the Style of Wildchild) [Karaoke Version] - Single] (single) 66SNKGwXNlcyRSS17PPVoE",
+    "Renegade Master - Radio Edit / Wildchild [Electrónica Vieja: Éxitos] (compilation) 5XPBlxyfQJmnl8L2HnrjV3",
+    "Renegade Master 98 (made popular by Wildchild) [backing version] / Party Tyme [Dance & Disco Hits 8 - Party Tyme (Backing Versions)] (compilation) 2p19XWBa4Ysdh2p19uaeqL",
+    "Renegade Master 98 (In the Style of Wildchild) [Karaoke Version] / Ameritz Audio Karaoke [Renegade Master 98 (In the Style of Wildchild) [Karaoke Version] - Single] (single) 7ICi1Xb2JT4T5Np683KGkQ",
+    "Renegade Master '98 (In the Style of Wildchild) [Karaoke Version] / Ameritz - Karaoke [Karaoke - Dance and Disco Vol. 37] (album) 1DNU67eQ1gQHLwsElmMzId",
+    "Renegade Master '98 (Karaoke-Version) As Made Famous By: Wildchild / Studio Group [Karaoke Dance: Sexy Eyes] (album) 56Whx9k7WdxneU8jK7fGDO",
+    "Renegade Master 98 (In the Style of Wildchild) [Karaoke Version] / Ameritz Audio Karaoke [Ameritz Karaoke Gold - Hip Hop, Vol. 2] (album) 4aBbWmIfzCAI4q3K8ns6dB",
+    "Renegade Master / Skytech, The M [Renegade Master] (single) 7cBn2YVWsQFR2R1BV7swyB",
+    "Renegade Master / Radical Redemption [Resurrexion] (album) 1stx3Kz1nhvlo0fcd300Oo",
+    "Renewal / Amos Stovall [Renewal] (single) 0ZkzjDOIBXYJQTmETURpA4"
+   ]
   },
   {
    "input": "Bamboo - Bamboogie",
@@ -156,8 +217,17 @@
   },
   {
    "input": "S-J - I Feel Divine",
-   "match": null,
-   "ov": "null"
+   "match": {
+    "id": "6Y00yj6mhcdjpg9lXPOrxp",
+    "title": "I Feel Divine - Baby Doc Mix",
+    "artists": [
+     "S-J",
+     "Baby Doc"
+    ],
+    "album": "React Test Nine",
+    "score": 98
+   },
+   "ov": "{\"artist\": \"S-J\", \"query\": \"I Feel Divine S-J\", \"title\": \"I Feel Divine\"}"
   },
   {
    "input": "Kaleef - Sands of Time",
@@ -174,8 +244,17 @@
   },
   {
    "input": "Somore feat. Damon Trueitt - I Refuse (What You Want)",
-   "match": null,
-   "ov": "null"
+   "match": {
+    "id": "6X00moMegr2nwytMZbiD5P",
+    "title": "I Refuse (What You Want) - Industry Standard Radio Mix",
+    "artists": [
+     "Somore",
+     "Damon Trueitt"
+    ],
+    "album": "I Refuse: Collected, Vol.1 (Remixes)",
+    "score": 98
+   },
+   "ov": "{\"artist\": \"Somore\", \"query\": \"I Refuse Somore\", \"title\": \"I Refuse\"}"
   },
   {
    "input": "Goldie - Temper Temper",
@@ -246,7 +325,29 @@
   {
    "input": "Juliet Roberts - Free Love 98",
    "match": null,
-   "ov": "null"
+   "ov": "{\"artist\": \"Juliet Roberts\", \"query\": \"Free Love 98 Juliet Roberts\", \"title\": \"Free Love 98\"}",
+   "candidates": [
+    "Free Love / Juliet Roberts [Natural Thing] (album) 1cqFwMCVPiSQVLrlTWUGYM",
+    "Free Love - 7\" Edit / Juliet Roberts [Natural Thing] (album) 4PvFSXs5twD0ZA0LgHJOa7",
+    "Free Love - Original Mix / Super8 & Tab, Jan Burton [Empire] (album) 6K0bsDGiTHR37ZkpVRg6LH",
+    "Space Mix '98 / Modern Talking [25 Years Of Disco-Pop] (compilation) 0ATlCapTlxbOnV4pPQ3uik",
+    "Love Me / Chumbawamba [Anarchy] (album) 0A1NUaCqRJf1rFGyokTa43",
+    "Freedom 90 / Elektrik Disko, Robert Bartko [Freedom 90] (single) 2DN63cBeuUlcnnOIEqe7Tb",
+    "Romeo & Juliet / Peter McPoland [Romeo & Juliet] (single) 1VyA8mbSyXOdJx2lguR8Uu",
+    "PEOPLE OF THE WORLD / MS-LIVE [Another Train] (single) 0aHTRqc9XTApyhkcAVbL2N",
+    "Space Mix / Modern Talking [Alone] (album) 7g9fYeuq8lXzyG5WM9l3ak",
+    "PEOPLE OF THE WORLD / MS-LIVE [PEOPLE OF THE WORLD] (single) 4wch7wz4KqGQZ8dHWCU7TA",
+    "Free Love / Juliet Roberts [Natural Thing] (album) 1cqFwMCVPiSQVLrlTWUGYM",
+    "Free Love - 7\" Edit / Juliet Roberts [Natural Thing] (album) 4PvFSXs5twD0ZA0LgHJOa7",
+    "Free Love - Original Mix / Super8 & Tab, Jan Burton [Empire] (album) 6K0bsDGiTHR37ZkpVRg6LH",
+    "Space Mix '98 / Modern Talking [25 Years Of Disco-Pop] (compilation) 0ATlCapTlxbOnV4pPQ3uik",
+    "Love Me / Chumbawamba [Anarchy] (album) 0A1NUaCqRJf1rFGyokTa43",
+    "Freedom 90 / Elektrik Disko, Robert Bartko [Freedom 90] (single) 2DN63cBeuUlcnnOIEqe7Tb",
+    "Romeo & Juliet / Peter McPoland [Romeo & Juliet] (single) 1VyA8mbSyXOdJx2lguR8Uu",
+    "PEOPLE OF THE WORLD / MS-LIVE [Another Train] (single) 0aHTRqc9XTApyhkcAVbL2N",
+    "Space Mix / Modern Talking [Alone] (album) 7g9fYeuq8lXzyG5WM9l3ak",
+    "PEOPLE OF THE WORLD / MS-LIVE [PEOPLE OF THE WORLD] (single) 4wch7wz4KqGQZ8dHWCU7TA"
+   ]
   },
   {
    "input": "Byron Stingily - You Make me Feel (Mighty Real)",
@@ -303,12 +404,63 @@
   {
    "input": "De'Lacy - Hideaway 1998",
    "match": null,
-   "ov": "null"
+   "ov": "{\"artist\": \"De'Lacy\", \"query\": \"Hideaway 1998 De'Lacy\", \"title\": \"Hideaway 1998\"}",
+   "candidates": [
+    "Hideaway - Deep Dish Radio Edit / De'Lacy, Deep Dish [Deep Dish Vs. De'Lacy] (single) 3AFeoRQ6sHPncfrDeCqmkZ",
+    "Hideaway / De'Lacy [Underground House Party Vol. 1] (compilation) 5oFPJ6ath9Ln0bbVWB6Njf",
+    "Hideaway - 187 Lockdown Hidden Vocal Dub / De'Lacy, 187 Lockdown [Hideaway #2] (single) 2pEAaKm5v1SWHay6D8N6B5",
+    "Hideaway / Kiesza [Sound Of A Woman] (album) 51tUT1gHE30GQPhn1agudM",
+    "Hideaway / Kiesza [Sound Of A Woman] (album) 5fYovldszObZhx7XdvMbgN",
+    "Hideaway - Nu-Birth Full Vocal Edit / De'Lacy, Nu-Birth [Hideaway #2] (single) 2UR8Vu0w1aJQe8zcuvPQKH",
+    "Hideaway - Nu-Birth Full Vocal Mix / De'Lacy, Nu-Birth [Hideaway #2] (single) 01B5MpUQ8kV6bH53PNfhat",
+    "Hideaway - Nu-Birth Push Deepa Dub / De'Lacy, Nu-Birth [Hideaway #2] (single) 3rqbCOI0wMz8ayhYaXY1gl",
+    "Hideaway - Radio Edit / Elias Stone [Sunday Morning] (album) 60XUHk9HabdnYnqkxEj6RB",
+    "Are U Ready 4 Us / Three 6 Mafia [Chapter 2: World Domination] (album) 6O1pN8BnLQCYxzcrEJK3Og",
+    "Hideaway - Deep Dish Radio Edit / De'Lacy, Deep Dish [Deep Dish Vs. De'Lacy] (single) 3AFeoRQ6sHPncfrDeCqmkZ",
+    "Hideaway / De'Lacy [Underground House Party Vol. 1] (compilation) 5oFPJ6ath9Ln0bbVWB6Njf",
+    "Hideaway - 187 Lockdown Hidden Vocal Dub / De'Lacy, 187 Lockdown [Hideaway #2] (single) 2pEAaKm5v1SWHay6D8N6B5",
+    "Hideaway / Kiesza [Sound Of A Woman] (album) 51tUT1gHE30GQPhn1agudM",
+    "Hideaway / Kiesza [Sound Of A Woman] (album) 5fYovldszObZhx7XdvMbgN",
+    "Hideaway - Nu-Birth Full Vocal Edit / De'Lacy, Nu-Birth [Hideaway #2] (single) 2UR8Vu0w1aJQe8zcuvPQKH",
+    "Hideaway - Nu-Birth Full Vocal Mix / De'Lacy, Nu-Birth [Hideaway #2] (single) 01B5MpUQ8kV6bH53PNfhat",
+    "Hideaway - Nu-Birth Push Deepa Dub / De'Lacy, Nu-Birth [Hideaway #2] (single) 3rqbCOI0wMz8ayhYaXY1gl",
+    "Hideaway - Radio Edit / Elias Stone [Sunday Morning] (album) 60XUHk9HabdnYnqkxEj6RB",
+    "Are U Ready 4 Us / Three 6 Mafia [Chapter 2: World Domination] (album) 6O1pN8BnLQCYxzcrEJK3Og"
+   ]
   },
   {
    "input": "B.B.E. - Desire",
    "match": null,
-   "ov": "null"
+   "ov": "{\"artist\": \"B.B.E.\", \"query\": \"Desire B.B.E.\", \"title\": \"Desire\"}",
+   "candidates": [
+    "Desire / Ian Asher, Olly Alexander (Years & Years) [Desire] (single) 4sMR8fuTzbUyzB0asxifV0",
+    "Desire (with Sam Smith) / Calvin Harris, Sam Smith [Desire (with Sam Smith)] (single) 22dUzMFttcR3uU17NcOAIv",
+    "Desire / BYBN, Ayca [Desire] (single) 4Y2jhlFMwHyCrr6xSxxG5u",
+    "Desire (In the Style of B.B.E.) [Karaoke Version] / Ameritz Countdown Karaoke [Desire (In the Style of B.B.E.) [Karaoke Version] - Single] (single) 3jDJw65dTSjs7PaYy16i7n",
+    "Desire / Roni Griffith [Roni Griffith] (album) 74wUVcWvCHcve3EE9SEj3u",
+    "Desire / BVA [The Dam Builder] (album) 0cICDjiHRDjBVIumgd1kKI",
+    "Edge of Desire / Jonas Blue, Malive [Edge of Desire] (single) 4A56h4B9xUuMMXoKuj18HT",
+    "Desire / RUSSI, VANDR [Desire] (single) 2YAyfrMhJEiWgE69zjpINl",
+    "Desire - Short Cut / Blank & Jones [The Singles (Expanded Edition)] (album) 7qvRGIoWOLSCTjwMOSNVva",
+    "Save Tonight / Eagle-Eye Cherry [Desireless] (album) 0smyCrJiibi2uwCiq5R1vj",
+    "Desire / Tove Lo, SG Lewis [HEAT] (single) 4gZUsulDxBJUHRcyFKYKYf",
+    "Desires / Calior, Boix & Breakloop, El Khatib [Desires] (single) 7gQdu1dNnuaDL1wIaQNG29",
+    "Desires (Extended Mix) / Calior, Boix & Breakloop, El Khatib [Desires] (single) 413WEDLgdqepHYKBSCRwmX",
+    "Desire / emojn, selambendipper [Desire] (single) 6ieEyoSo2EQeEWGnd6edno",
+    "Desire / D-Block Europe [Home Alone 2] (album) 6N0dFsh16LrXwQQJY553en",
+    "Desire is a Trap / Bladee, Ecco2k [Crest] (album) 3xTUOCFRAsBHVFuwhpv5t3",
+    "Bad Desire (With or Without You) (English Ver.) / ENHYPEN [DESIRE : UNLEASH] (album) 4N8IFzGERNBWoQyzYVYEoJ",
+    "Desire / Ian Asher, Olly Alexander (Years & Years) [Desire] (single) 4sMR8fuTzbUyzB0asxifV0",
+    "Desire (with Sam Smith) / Calvin Harris, Sam Smith [Desire (with Sam Smith)] (single) 22dUzMFttcR3uU17NcOAIv",
+    "Desire / BYBN, Ayca [Desire] (single) 4Y2jhlFMwHyCrr6xSxxG5u",
+    "Desire (In the Style of B.B.E.) [Karaoke Version] / Ameritz Countdown Karaoke [Desire (In the Style of B.B.E.) [Karaoke Version] - Single] (single) 3jDJw65dTSjs7PaYy16i7n",
+    "Desire / Roni Griffith [Roni Griffith] (album) 74wUVcWvCHcve3EE9SEj3u",
+    "Desire / BVA [The Dam Builder] (album) 0cICDjiHRDjBVIumgd1kKI",
+    "Edge of Desire / Jonas Blue, Malive [Edge of Desire] (single) 4A56h4B9xUuMMXoKuj18HT",
+    "Desire / RUSSI, VANDR [Desire] (single) 2YAyfrMhJEiWgE69zjpINl",
+    "Desire - Short Cut / Blank & Jones [The Singles (Expanded Edition)] (album) 7qvRGIoWOLSCTjwMOSNVva",
+    "Save Tonight / Eagle-Eye Cherry [Desireless] (album) 0smyCrJiibi2uwCiq5R1vj"
+   ]
   },
   {
    "input": "Da Hool - Meet Her at the Love Parade",
@@ -330,7 +482,29 @@
   {
    "input": "Encore - Le Disc Jockey",
    "match": null,
-   "ov": "null"
+   "ov": "{\"artist\": \"Encore\", \"query\": \"Le Disc Jockey Encore\", \"title\": \"Le Disc Jockey\"}",
+   "candidates": [
+    "Le Disc Jockey (In the Style of Encore) [Karaoke Version] / Ameritz Countdown Karaoke [Karaoke Hits from 1998, Vol. 15] (album) 1ycwhypRKQrTCB4qUsbZ2V",
+    "Encore Une Fois - Future Breeze Edit / Sash!, Future Breeze [It's My Life] (album) 3UPBOL5UtCZmJRwioMkfLD",
+    "Raindrops (Encore une fois Pt. II) - Radio Edit / Sash!, Stunt [Raindrops] (single) 4RqWHBiQvNyRdnkmwBsYWX",
+    "Encore Une Fois - Future Breeze Edit / Sash!, Future Breeze [Encore Une Fois] (single) 6m5HFoRhEydgffivAMPr3b",
+    "Le Disc-Jockey (Karaoke Version) - Originally Performed By Encore / La-Le-Lu [Electronic Mix, Vol. 3 (Karaoke Version)] (album) 584i2Q19NvseCPY4dDQSWt",
+    "Encore Une Fois - Future Breeze Edit / Sash!, Future Breeze [The Best Of] (compilation) 1WC0C89uOEHw7BZ44chkVx",
+    "Encore / Erwin Jamko [Encore] (single) 4BKCpVXw3koqErH99CvggY",
+    "Encore Une Fois - Original 12\" Mix / Sash! [The Best Of] (compilation) 1IpdoTTbucPimt6LdEDiWj",
+    "Encourage / DJ Romanoff [Elevate] (album) 4FOYafcze3EJvykGY8fj5h",
+    "Face Off / Matthieu Desnos [Face Off] (single) 262phc4of2BepCrYRPFTRG",
+    "Le Disc Jockey (In the Style of Encore) [Karaoke Version] / Ameritz Countdown Karaoke [Karaoke Hits from 1998, Vol. 15] (album) 1ycwhypRKQrTCB4qUsbZ2V",
+    "Encore Une Fois - Future Breeze Edit / Sash!, Future Breeze [It's My Life] (album) 3UPBOL5UtCZmJRwioMkfLD",
+    "Raindrops (Encore une fois Pt. II) - Radio Edit / Sash!, Stunt [Raindrops] (single) 4RqWHBiQvNyRdnkmwBsYWX",
+    "Encore Une Fois - Future Breeze Edit / Sash!, Future Breeze [Encore Une Fois] (single) 6m5HFoRhEydgffivAMPr3b",
+    "Le Disc-Jockey (Karaoke Version) - Originally Performed By Encore / La-Le-Lu [Electronic Mix, Vol. 3 (Karaoke Version)] (album) 584i2Q19NvseCPY4dDQSWt",
+    "Encore Une Fois - Future Breeze Edit / Sash!, Future Breeze [The Best Of] (compilation) 1WC0C89uOEHw7BZ44chkVx",
+    "Encore / Erwin Jamko [Encore] (single) 4BKCpVXw3koqErH99CvggY",
+    "Encore Une Fois - Original 12\" Mix / Sash! [The Best Of] (compilation) 1IpdoTTbucPimt6LdEDiWj",
+    "Encourage / DJ Romanoff [Elevate] (album) 4FOYafcze3EJvykGY8fj5h",
+    "Face Off / Matthieu Desnos [Face Off] (single) 262phc4of2BepCrYRPFTRG"
+   ]
   },
   {
    "input": "Dive - Boogie",
@@ -348,7 +522,29 @@
   {
    "input": "DJ Supreme - Tha Horns of Jericho",
    "match": null,
-   "ov": "null"
+   "ov": "{\"artist\": \"DJ Supreme\", \"query\": \"Tha Horns of Jericho DJ Supreme\", \"title\": \"Tha Horns of Jericho\"}",
+   "candidates": [
+    "Supreme / DJ Galactic [Galactic Journey] (album) 3uX0O4G5Fv7LCRQJap7fMA",
+    "Supreme Boss / Jerry Orezalby [Beyond Valhalla] (album) 5MYgFpuevPZncoOJXpTmmq",
+    "Here We Go - Live at the Funhouse, NYC - 1984 / Run–D.M.C. [RUN-DMC (Expanded Edition)] (album) 6rs1Jt3bqNdPN01kQeAXX5",
+    "Supremacy / Harpazz [Supremacy] (single) 0w1NzDJmBtlJCSw1Ct77SI",
+    "Here We Go - Live at the Funhouse Bleeped Version / Run–D.M.C. [The Mixes] (album) 12HMB7fvzQcV0ZnXQvkQzF",
+    "Here We Go - Live at the Funhouse, NYC - 1984 / Run–D.M.C. [The Essential Run DMC] (compilation) 3bv9xLUDKPpOQgwl0WwVP5",
+    "Hollis Crew (Krush-Groove 2) / Run–D.M.C. [Run DMC] (album) 2xy2L2zEAwFPK6jpuW81pV",
+    "Hollis Crew (Krush-Groove 2) / Run–D.M.C. [It's Like This - The Best Of] (compilation) 5bezKilM6IWIRBqppD5Emb",
+    "Yoda Loves Jazz / DJ WILLY WOW! [Peace Throughout the Galaxy: A Star Wars Story] (album) 7DNPXjTkDaBVcTkVX86JrX",
+    "Hollis Crew (Krush-Groove 2) / Run–D.M.C. [Run DMC] (album) 6VejCQDR2GtbpTlLkoBR1S",
+    "Supreme / DJ Galactic [Galactic Journey] (album) 3uX0O4G5Fv7LCRQJap7fMA",
+    "Supreme Boss / Jerry Orezalby [Beyond Valhalla] (album) 5MYgFpuevPZncoOJXpTmmq",
+    "Here We Go - Live at the Funhouse, NYC - 1984 / Run–D.M.C. [RUN-DMC (Expanded Edition)] (album) 6rs1Jt3bqNdPN01kQeAXX5",
+    "Supremacy / Harpazz [Supremacy] (single) 0w1NzDJmBtlJCSw1Ct77SI",
+    "Here We Go - Live at the Funhouse Bleeped Version / Run–D.M.C. [The Mixes] (album) 12HMB7fvzQcV0ZnXQvkQzF",
+    "Here We Go - Live at the Funhouse, NYC - 1984 / Run–D.M.C. [The Essential Run DMC] (compilation) 3bv9xLUDKPpOQgwl0WwVP5",
+    "Hollis Crew (Krush-Groove 2) / Run–D.M.C. [Run DMC] (album) 2xy2L2zEAwFPK6jpuW81pV",
+    "Hollis Crew (Krush-Groove 2) / Run–D.M.C. [It's Like This - The Best Of] (compilation) 5bezKilM6IWIRBqppD5Emb",
+    "Yoda Loves Jazz / DJ WILLY WOW! [Peace Throughout the Galaxy: A Star Wars Story] (album) 7DNPXjTkDaBVcTkVX86JrX",
+    "Hollis Crew (Krush-Groove 2) / Run–D.M.C. [Run DMC] (album) 6VejCQDR2GtbpTlLkoBR1S"
+   ]
   },
   {
    "input": "Hurricane 1 - Only the Strongest Will Survive",
@@ -405,12 +601,56 @@
   {
    "input": "Milk Incorporated - Good Enough (La Vache)",
    "match": null,
-   "ov": "null"
+   "ov": "{\"artist\": \"Milk Incorporated\", \"query\": \"Good Enough Milk Incorporated\", \"title\": \"Good Enough\"}",
+   "candidates": [
+    "Good Enough / Bayonne [Filters] (album) 5quUKIlkSnpi9w5Ab641Ks",
+    "Good Enough / Jerome, GESES, Charles B [Good Enough] (single) 4EvwrmjZaRHGkOvtfSnJXX",
+    "Good Enough / ZEVY, Abby Carey [Good Enough] (single) 4XnCLYGnyAxLob2rMXjw0w",
+    "Whack Clap Back Track / Emily May [Crypdid Nation] (album) 0Kvbvno2dxSoNCTrVhWq8R",
+    "Space Inc. (feat. ISHMAEL) - Edit / Paul Epworth, ISHMAEL [Space Inc. (feat. ISHMAEL)] (single) 0DaxOUuYZfBmkPaHME4F2x",
+    "Consider My Love / Kenichiro Nishihara, Pismo [Kaleidoscope Suite (Best mix and Remixes)] (album) 180OiZA4yxHv0fIYvEQKIu",
+    "Good Time / André Aguado [Good Time] (single) 6GLACtvH8FCRrqDfX9Ba95",
+    "Honeymoon / MoonD'shake [Paradise Tea] (album) 2kPwS0AAZAlYWRZmzJdE55",
+    "Creative Luxury 2 (Freestyle) / aroomfullofmirrors [Creative Luxury 2 (Freestyle)] (single) 3mdYffy3GLyysx05Xwzi0P",
+    "SWEET 26 / Patagonist [SWEET 26] (single) 2QTvdpTgABW20TWp4YbsSw",
+    "Good Enough / Bayonne [Filters] (album) 5quUKIlkSnpi9w5Ab641Ks",
+    "Good Enough / Jerome, GESES, Charles B [Good Enough] (single) 4EvwrmjZaRHGkOvtfSnJXX",
+    "Good Enough / ZEVY, Abby Carey [Good Enough] (single) 4XnCLYGnyAxLob2rMXjw0w",
+    "Whack Clap Back Track / Emily May [Crypdid Nation] (album) 0Kvbvno2dxSoNCTrVhWq8R",
+    "Space Inc. (feat. ISHMAEL) - Edit / Paul Epworth, ISHMAEL [Space Inc. (feat. ISHMAEL)] (single) 0DaxOUuYZfBmkPaHME4F2x",
+    "Consider My Love / Kenichiro Nishihara, Pismo [Kaleidoscope Suite (Best mix and Remixes)] (album) 180OiZA4yxHv0fIYvEQKIu",
+    "Good Time / André Aguado [Good Time] (single) 6GLACtvH8FCRrqDfX9Ba95",
+    "Honeymoon / MoonD'shake [Paradise Tea] (album) 2kPwS0AAZAlYWRZmzJdE55",
+    "Creative Luxury 2 (Freestyle) / aroomfullofmirrors [Creative Luxury 2 (Freestyle)] (single) 3mdYffy3GLyysx05Xwzi0P",
+    "SWEET 26 / Patagonist [SWEET 26] (single) 2QTvdpTgABW20TWp4YbsSw"
+   ]
   },
   {
    "input": "Martha Wash feat. RuPaul - It's Raining Men... the Sequel",
    "match": null,
-   "ov": "null"
+   "ov": "{\"artist\": \"Martha Wash\", \"query\": \"It's Raining Men... the Sequel Martha Wash\", \"title\": \"It's Raining Men... the Sequel\"}",
+   "candidates": [
+    "It's Raining Men - The Sequel (Karaoke-Version) - As Made Famous By: Martha Wash Feat. Rupaul / Studio Group [Karaoke Dance: Get-A-way] (album) 2ZZjXqTs2sdBZhchvnxY9O",
+    "It's Raining Men / The Weather Girls [Success] (album) 2IvetNzSZMH5gwjInoyr18",
+    "It's Raining Men / The Weather Girls [The Best of Disco] (compilation) 5g6nzsOxwxdoj6sqAl0NXB",
+    "It's Raining Men / The Weather Girls [Super Hits] (compilation) 7iFwfXNYy0goAL54aupC7Q",
+    "It's Raining Men / The Weather Girls [80s 100 Hits] (compilation) 5TgD3Wh5ZUZnUU4tmVvJbx",
+    "Raining Men / Rihanna, Nicki Minaj [Loud] (album) 0XZHZslvxrByI84hFYWyXS",
+    "It's Raining Men / The Weather Girls [Masters Series - 80's Club Party] (compilation) 7lzGB9gTdKox3jIBTsPrbh",
+    "kreide / Caro Schaeffler [kreide] (single) 0N4l4XozxgPVB8WKSQUL4X",
+    "Hotdog / Waifu Jackson [Hotdog] (single) 1vWncjovbMFQOBtbGIzjPP",
+    "flieder / Caro Schaeffler [flieder] (single) 06egjTDisgwxR70hVgN61m",
+    "It's Raining Men - The Sequel (Karaoke-Version) - As Made Famous By: Martha Wash Feat. Rupaul / Studio Group [Karaoke Dance: Get-A-way] (album) 2ZZjXqTs2sdBZhchvnxY9O",
+    "It's Raining Men / The Weather Girls [Success] (album) 2IvetNzSZMH5gwjInoyr18",
+    "It's Raining Men / The Weather Girls [The Best of Disco] (compilation) 5g6nzsOxwxdoj6sqAl0NXB",
+    "It's Raining Men / The Weather Girls [Super Hits] (compilation) 7iFwfXNYy0goAL54aupC7Q",
+    "It's Raining Men / The Weather Girls [80s 100 Hits] (compilation) 5TgD3Wh5ZUZnUU4tmVvJbx",
+    "Raining Men / Rihanna, Nicki Minaj [Loud] (album) 0XZHZslvxrByI84hFYWyXS",
+    "It's Raining Men / The Weather Girls [Masters Series - 80's Club Party] (compilation) 7lzGB9gTdKox3jIBTsPrbh",
+    "kreide / Caro Schaeffler [kreide] (single) 0N4l4XozxgPVB8WKSQUL4X",
+    "Hotdog / Waifu Jackson [Hotdog] (single) 1vWncjovbMFQOBtbGIzjPP",
+    "flieder / Caro Schaeffler [flieder] (single) 06egjTDisgwxR70hVgN61m"
+   ]
   },
   {
    "input": "Sandy B - Make the World Go Round",
@@ -538,8 +778,19 @@
   },
   {
    "input": "Voices Of Life - The Word Is Love (Say the Word)",
-   "match": null,
-   "ov": "null"
+   "match": {
+    "id": "6n5C6c3oXV3v6gUZzSc3dF",
+    "title": "The Word Is Love - Paul Anthony & Atom Pushers Remix",
+    "artists": [
+     "Atom Pushers",
+     "Paul Anthony",
+     "Steve \"Silk\" Hurley",
+     "Voices Of Life"
+    ],
+    "album": "The Word Is Love (S&S Remixes)",
+    "score": 98
+   },
+   "ov": "{\"artist\": \"Voices Of Life\", \"query\": \"The Word Is Love Voices Of Life\", \"title\": \"The Word Is Love\"}"
   },
   {
    "input": "Alexia - Uh La La La",
@@ -664,7 +915,29 @@
   {
    "input": "Fire Island feat. Loleatta Holloway - Shout to the Top!",
    "match": null,
-   "ov": "null"
+   "ov": "{\"artist\": \"Fire Island\", \"query\": \"Shout to the Top Fire Island\", \"title\": \"Shout to the Top\"}",
+   "candidates": [
+    "RULE THA WORLD / Terror Reid, Lil Darkie [DROWNED GOD] (album) 5nwhFMMGqjlPj9mTee29pG",
+    "Naked / Doja Cat [Planet Her (Deluxe)] (album) 7E01yTzdhlzS4H4rH2k7HH",
+    "Luck Runs Out / Jorge Rivera-Herrans, Cast of EPIC: The Musical, Armando Julián [EPIC: The Ocean Saga (Official Concept Album)] (single) 4EXwXh99qHAObiMKu9p222",
+    "Locust Point / Brothertiger [Locust Point] (single) 3SkOP9zVGi2tP3mSHsWMIw",
+    "Run It Back!! / De La Soul, Nas [Cabin In The Sky] (album) 3YB9aijWreezTUgRzQhwrZ",
+    "Big League / Grafh, Joyner Lucas [Sometimes Money Cost Too Much] (album) 1oWuu3PUl61FAcvPCh5RWu",
+    "Island Size / Hazel Calm [Island Size] (single) 6DqnQjIQ4YiiYKflnTSxQx",
+    "Fireflies / Soothing Oasis [Breathing Forest] (album) 72n6VeSV4s6jXW3Fh5sy8y",
+    "Island Life / Yanoso [Island Life] (single) 5pGfjTZkXYNfXnigDud41J",
+    "Island Getaway / Limejack [Island Getaway] (single) 2xMFwC3s0N7tBd9IylDHFp",
+    "RULE THA WORLD / Terror Reid, Lil Darkie [DROWNED GOD] (album) 5nwhFMMGqjlPj9mTee29pG",
+    "Naked / Doja Cat [Planet Her (Deluxe)] (album) 7E01yTzdhlzS4H4rH2k7HH",
+    "Luck Runs Out / Jorge Rivera-Herrans, Cast of EPIC: The Musical, Armando Julián [EPIC: The Ocean Saga (Official Concept Album)] (single) 4EXwXh99qHAObiMKu9p222",
+    "Locust Point / Brothertiger [Locust Point] (single) 3SkOP9zVGi2tP3mSHsWMIw",
+    "Run It Back!! / De La Soul, Nas [Cabin In The Sky] (album) 3YB9aijWreezTUgRzQhwrZ",
+    "Big League / Grafh, Joyner Lucas [Sometimes Money Cost Too Much] (album) 1oWuu3PUl61FAcvPCh5RWu",
+    "Island Size / Hazel Calm [Island Size] (single) 6DqnQjIQ4YiiYKflnTSxQx",
+    "Fireflies / Soothing Oasis [Breathing Forest] (album) 72n6VeSV4s6jXW3Fh5sy8y",
+    "Island Life / Yanoso [Island Life] (single) 5pGfjTZkXYNfXnigDud41J",
+    "Island Getaway / Limejack [Island Getaway] (single) 2xMFwC3s0N7tBd9IylDHFp"
+   ]
   },
   {
    "input": "Kristine Blond - Love Shy",
@@ -775,7 +1048,29 @@
   {
    "input": "Wildchild feat. Jomalski - Bad Boy",
    "match": null,
-   "ov": "null"
+   "ov": "{\"artist\": \"Wildchild\", \"query\": \"Bad Boy Wildchild\", \"title\": \"Bad Boy\"}",
+   "candidates": [
+    "Bad Boy / Cascada [Everytime We Touch (Premium Edition)] (album) 1p5jgCAGFDBIBs6ZbWIMvA",
+    "Tough Love / Nessa Barrett [Tough Love] (album) 1qeDiZrY4LBsycOVHSlYWI",
+    "Bad boy / Marwa Loud [Loud] (album) 0RE4crnT3jRms1xxVlEZx2",
+    "Criminal / Britney Spears [Femme Fatale (Deluxe Version)] (album) 6T689Jvh5KrSXyaPtUWZtQ",
+    "Bad Boy / Toby DEE, Scheffwell, Jasmina Oder [Bad Boy] (single) 1U5mvk4PxxdpvgRIudPeM0",
+    "Her Eyes / Charlie Jeer [Her Eyes] (single) 26v8Oqvrztt4DyhhsBjVQ7",
+    "Bad Boy Riddim / Puri [Bad Boy Riddim] (single) 29EOthaa2afyOi7QZgYxHp",
+    "Bad Boy - Techno / VXLTAGE [Bad Boy (Techno)] (single) 63tuIUMNuaZx1Jyx9LuKm0",
+    "Bad Boys / Scotty [Bad Boys] (single) 7zgp0WuVkKUXFBoaezDpi6",
+    "Bad Boy / Nate Conner [Bad Boy] (single) 6ul71V9FUY9LFZD68NO0P3",
+    "Bad Boy / Cascada [Everytime We Touch (Premium Edition)] (album) 1p5jgCAGFDBIBs6ZbWIMvA",
+    "Tough Love / Nessa Barrett [Tough Love] (album) 1qeDiZrY4LBsycOVHSlYWI",
+    "Bad boy / Marwa Loud [Loud] (album) 0RE4crnT3jRms1xxVlEZx2",
+    "Criminal / Britney Spears [Femme Fatale (Deluxe Version)] (album) 6T689Jvh5KrSXyaPtUWZtQ",
+    "Bad Boy / Toby DEE, Scheffwell, Jasmina Oder [Bad Boy] (single) 1U5mvk4PxxdpvgRIudPeM0",
+    "Her Eyes / Charlie Jeer [Her Eyes] (single) 26v8Oqvrztt4DyhhsBjVQ7",
+    "Bad Boy Riddim / Puri [Bad Boy Riddim] (single) 29EOthaa2afyOi7QZgYxHp",
+    "Bad Boy - Techno / VXLTAGE [Bad Boy (Techno)] (single) 63tuIUMNuaZx1Jyx9LuKm0",
+    "Bad Boys / Scotty [Bad Boys] (single) 7zgp0WuVkKUXFBoaezDpi6",
+    "Bad Boy / Nate Conner [Bad Boy] (single) 6ul71V9FUY9LFZD68NO0P3"
+   ]
   },
   {
    "input": "Sylk 130 - Last Night a DJ Saved My Life",
@@ -807,7 +1102,29 @@
   {
    "input": "Tzant feat. The Original ODC MC - Sounds of Wickedness",
    "match": null,
-   "ov": "null"
+   "ov": "{\"artist\": \"Tzant\", \"query\": \"Sounds of Wickedness Tzant\", \"title\": \"Sounds of Wickedness\"}",
+   "candidates": [
+    "Journey to Infernukeorreka / Inquisition [Into the Infernal Regions of the Ancient Cult] (album) 1acDS4w6mVTUXkVnREPeoB",
+    "Don't Sing the Blues / Bohnes [Don't Sing The Blues] (single) 0zlvsYRuNSDSmMmtrFzE7B",
+    "Wicked Bride / Antenora [Nekronomikon] (album) 4fYpLKEZNU1uW3YuCTz0Mw",
+    "Pump Pump / Snoop Dogg [Doggystyle] (album) 4h4DwmPoliocSmF7J33pDP",
+    "Pump Pump / Snoop Dogg [Doggystyle (30th Anniversary Edition)] (album) 27Ou2ejuujbCXnbGkXJcIw",
+    "Renewal / Tankeflukt [Renewal] (single) 64PpE5JdBOQ4boR8xQa3rB",
+    "Forefathers' Eve (Part II) / Upiór [Forefathers' Eve (Redemption)] (album) 5iFkvFZbPTNXC065dsFPbW",
+    "Dear Unbeliever / Brandao [Dear Unbeliever] (single) 4WBFXgBEZzAS6rzR5YRYtV",
+    "I CAME TO KICK IT / Music In Motion [I CAME TO KICK IT] (single) 5f8HYfmNBgYJ9pB8K15R6S",
+    "Misinformed / Abstraktius Artimus [Misinformed] (single) 38EiIHLrdY5qOPmRSV6UnC",
+    "Journey to Infernukeorreka / Inquisition [Into the Infernal Regions of the Ancient Cult] (album) 1acDS4w6mVTUXkVnREPeoB",
+    "Don't Sing the Blues / Bohnes [Don't Sing The Blues] (single) 0zlvsYRuNSDSmMmtrFzE7B",
+    "Wicked Bride / Antenora [Nekronomikon] (album) 4fYpLKEZNU1uW3YuCTz0Mw",
+    "Pump Pump / Snoop Dogg [Doggystyle] (album) 4h4DwmPoliocSmF7J33pDP",
+    "Pump Pump / Snoop Dogg [Doggystyle (30th Anniversary Edition)] (album) 27Ou2ejuujbCXnbGkXJcIw",
+    "Renewal / Tankeflukt [Renewal] (single) 64PpE5JdBOQ4boR8xQa3rB",
+    "Forefathers' Eve (Part II) / Upiór [Forefathers' Eve (Redemption)] (album) 5iFkvFZbPTNXC065dsFPbW",
+    "Dear Unbeliever / Brandao [Dear Unbeliever] (single) 4WBFXgBEZzAS6rzR5YRYtV",
+    "I CAME TO KICK IT / Music In Motion [I CAME TO KICK IT] (single) 5f8HYfmNBgYJ9pB8K15R6S",
+    "Misinformed / Abstraktius Artimus [Misinformed] (single) 38EiIHLrdY5qOPmRSV6UnC"
+   ]
   },
   {
    "input": "187 Lockdown - Kung-Fu",
@@ -895,7 +1212,29 @@
   {
    "input": "Freakpower - No Way",
    "match": null,
-   "ov": "null"
+   "ov": "{\"artist\": \"Freakpower\", \"query\": \"No Way Freakpower\", \"title\": \"No Way\"}",
+   "candidates": [
+    "Girlfriend / Avril Lavigne [The Best Damn Thing (Expanded Edition)] (album) 45hOioMDJktr86iKDHC8gr",
+    "Closer / Ne-Yo [Year Of The Gentleman] (album) 0GX5oOKtU0nnx5OkhenW2i",
+    "Raya - Slowed / Zericxxn [Raya (Versions)] (single) 0z85gew8SrMCbKobMWvSCL",
+    "Lose My Mind (feat. Doja Cat) [From F1® The Movie] / Don Toliver, Doja Cat, F1 The Album [Lose My Mind (feat. Doja Cat) [From F1® The Movie]] (single) 02BcXEH1zJYbXSabPtNlKf",
+    "no way out / danjerr [no way out] (single) 1I40GXARRz6sE69mOZ4cXn",
+    "That's the Way It Is / Céline Dion [Love Again (Soundtrack from the Motion Picture)] (album) 0aKWpnMZCR42M9lLhnzJEZ",
+    "No Way Back / Meex000 [No Way Back] (single) 1FnjvAW4cIGDV7RuNYUkZZ",
+    "No Way Back / ZNM [NEXT WAVE V] (compilation) 65r0msnfcrgv4LMTF1NFJ0",
+    "No Way Out / Kristian Llov [No Way Out] (single) 060WAWLTkvC0NwpexGdowa",
+    "Magic Leaf / HEY-SMITH [Now Album] (album) 24PND3WyO7KMlkJOD90Pn7",
+    "Girlfriend / Avril Lavigne [The Best Damn Thing (Expanded Edition)] (album) 45hOioMDJktr86iKDHC8gr",
+    "Closer / Ne-Yo [Year Of The Gentleman] (album) 0GX5oOKtU0nnx5OkhenW2i",
+    "Raya - Slowed / Zericxxn [Raya (Versions)] (single) 0z85gew8SrMCbKobMWvSCL",
+    "Lose My Mind (feat. Doja Cat) [From F1® The Movie] / Don Toliver, Doja Cat, F1 The Album [Lose My Mind (feat. Doja Cat) [From F1® The Movie]] (single) 02BcXEH1zJYbXSabPtNlKf",
+    "no way out / danjerr [no way out] (single) 1I40GXARRz6sE69mOZ4cXn",
+    "That's the Way It Is / Céline Dion [Love Again (Soundtrack from the Motion Picture)] (album) 0aKWpnMZCR42M9lLhnzJEZ",
+    "No Way Back / Meex000 [No Way Back] (single) 1FnjvAW4cIGDV7RuNYUkZZ",
+    "No Way Back / ZNM [NEXT WAVE V] (compilation) 65r0msnfcrgv4LMTF1NFJ0",
+    "No Way Out / Kristian Llov [No Way Out] (single) 060WAWLTkvC0NwpexGdowa",
+    "Magic Leaf / HEY-SMITH [Now Album] (album) 24PND3WyO7KMlkJOD90Pn7"
+   ]
   },
   {
    "input": "Mica Paris - Stay",
@@ -1032,7 +1371,39 @@
   {
    "input": "B.B.E. - Deeper Love (Symphonic Paradise)",
    "match": null,
-   "ov": "null"
+   "ov": "{\"artist\": \"B.B.E.\", \"query\": \"Deeper Love B.B.E.\", \"title\": \"Deeper Love\"}",
+   "candidates": [
+    "Deeper Love / Double Touch [Deeper Love] (single) 7vY4hbChNHJudQQpPlnL5M",
+    "A Deeper Love (Vincenzo Callea, Luca Lento vs 42Na Remix) - We Love 90 Vs Paul & Luke / We Love 90, Paul, Luke, Vincenzo Callea, Luca Lento, 42Na [A Deeper Love (We Love 90 Vs Paul & Luke)] (album) 10bSjjKwOTvJhTQjKpD3Bc",
+    "Deep In Your Love / Alok, Bebe Rexha [Deep In Your Love] (single) 0sftzYE0YgPHXrvJyUyGjB",
+    "Dominoes / Jungle [Volcano] (album) 59rkTkputMqoxunf9IRzOc",
+    "It Takes Two (Deeper Love) - Radio Mix / Spike [It Takes Two] (single) 16fXiSZDdT2izXaBWxBtaf",
+    "World Hold On (Children of the Sky) - Radio Edit / Bob Sinclar, Steve Edwards [World Hold On (Children of the Sky) [Radio Edit]] (single) 3HGwI9qwq5XqBDeZBV3zti",
+    "Toca's Miracle / Armin van Buuren, Pete Tong, Poppy Baskcomb [Toca's Miracle] (single) 2dff2oZ433Dtyn8Pbq2YSZ",
+    "MY LOVE / Palm Brothers, Palau, Samyorai, Jaylen Deeper [MY LOVE] (single) 4L5aHDqHwLSwSudB9WXGty",
+    "Deeper / Tom Blacksmith [Deeper] (single) 669mKwphlql1xM5zEt8qS9",
+    "A Deeper Life / Chaos In The CBD, Isaac Aesili [A Deeper Life] (album) 2BeFVOi5hh545rnHTmDmPF",
+    "Deeper Love (Eddie Thoneick’s Big Room Radio Mix) / Berget Lewis, Eddie Thoneick [Deeper Love] (single) 1OZDkYjj0a8OqpOFsvJjI8",
+    "Deeper Love (Eddie Thoneick’s Big Room Mix) / Berget Lewis, Eddie Thoneick [Deeper Love] (single) 1GdiOBlD17E6q8iWxgnt2D",
+    "Deeper Love - Big Room Radio Mix / Eddie Thoneick, Berget Lewis [Deeper Love] (single) 0ifQcMwgQYhJ8tuB5AXbaZ",
+    "Deeper Love / Erik Bo [Deeper Love] (single) 0HfEs1xgywbB2Jg0XRBVtM",
+    "Deeper Love - Big Room Mix / Eddie Thoneick, Berget Lewis [Deeper Love] (single) 5PgGJzimguoL5FfVjCFEQf",
+    "Deeper Love - Ruff Mix / Eddie Thoneick, Berget Lewis [Deeper Love] (single) 4Q0UC0J2Lp9NGfdNNEy61W",
+    "Deeper Love - Ruff Radio Mix / Eddie Thoneick, Berget Lewis [Deeper Love] (single) 1NHFVcku5NTdaFq0Q7tNTU",
+    "Pride (A Deeper Love) - Hoxton Whores Remix / Kid Massive, Backwood, Elliotte Williams N'Dure, Hoxton Whores [In the Name of House, Vol. 9] (compilation) 0EIVYUjaUedkNQY80lAQxi",
+    "How Deep Is Your Love - Going Deeper Flip / Tooz, TBMN [HOW DEEP IS YOUR LOVE] (single) 4Gvc4wPdFQXMJqPHkqSbDp",
+    "Deeper Waters - Eva Be's Secret Lover Remix / Recloose, Joe Dukie, Eva Be [Eva Be Remixes] (compilation) 6FhGPtMYLFCE9joaYtsOw9",
+    "Deeper Love / Double Touch [Deeper Love] (single) 7vY4hbChNHJudQQpPlnL5M",
+    "A Deeper Love (Vincenzo Callea, Luca Lento vs 42Na Remix) - We Love 90 Vs Paul & Luke / We Love 90, Paul, Luke, Vincenzo Callea, Luca Lento, 42Na [A Deeper Love (We Love 90 Vs Paul & Luke)] (album) 10bSjjKwOTvJhTQjKpD3Bc",
+    "Deep In Your Love / Alok, Bebe Rexha [Deep In Your Love] (single) 0sftzYE0YgPHXrvJyUyGjB",
+    "Dominoes / Jungle [Volcano] (album) 59rkTkputMqoxunf9IRzOc",
+    "It Takes Two (Deeper Love) - Radio Mix / Spike [It Takes Two] (single) 16fXiSZDdT2izXaBWxBtaf",
+    "World Hold On (Children of the Sky) - Radio Edit / Bob Sinclar, Steve Edwards [World Hold On (Children of the Sky) [Radio Edit]] (single) 3HGwI9qwq5XqBDeZBV3zti",
+    "Toca's Miracle / Armin van Buuren, Pete Tong, Poppy Baskcomb [Toca's Miracle] (single) 2dff2oZ433Dtyn8Pbq2YSZ",
+    "MY LOVE / Palm Brothers, Palau, Samyorai, Jaylen Deeper [MY LOVE] (single) 4L5aHDqHwLSwSudB9WXGty",
+    "Deeper / Tom Blacksmith [Deeper] (single) 669mKwphlql1xM5zEt8qS9",
+    "A Deeper Life / Chaos In The CBD, Isaac Aesili [A Deeper Life] (album) 2BeFVOi5hh545rnHTmDmPF"
+   ]
   },
   {
    "input": "N.Y.C.C. - Fight for Your Right (To Party)",
@@ -1146,7 +1517,29 @@
   {
    "input": "Studio 2 - Travelling Man",
    "match": null,
-   "ov": "null"
+   "ov": "{\"artist\": \"Studio 2\", \"query\": \"Travelling Man Studio 2\", \"title\": \"Travelling Man\"}",
+   "candidates": [
+    "Traveling / Axel J [Traveling] (single) 28HpN7HuwsdfnsSNXXEzF3",
+    "Travelling Forward / Emanuel Taborda [Travelling Forward] (single) 5x151pbKDuqNHcjxKvlHDr",
+    "Travelling Bedtime / Loup Jordan [Touch of Light] (single) 7Dl1wM77zbT95MVJbBNWCr",
+    "Travelling Story / The Mill Basin Band [Travelling Story] (single) 35U8EnZgLHlBzREzo6UGpC",
+    "You Need Me, I Don't Need You - Live at the Bedford / Ed Sheeran [5] (album) 2GGOQWJo7FGEQojc7baekK",
+    "You Need Me, I Don't Need You - Live at the Bedford / Ed Sheeran [Live at the Bedford] (album) 5rJDpFuffh8UFEKqvzCAZP",
+    "What Ya Wanna Do? / ICE-T [Colors] (compilation) 6bV7X5Y9yj7olITT9RQuKZ",
+    "Travellers / Tiril Brandt [Travellers] (single) 2fnMQIFKjoBEwcVQdXPPBQ",
+    "Get Back / Ludacris [Getting Ready Hip Hop Mix] (compilation) 60GUDgjsO8JDhoENgjob1C",
+    "Just Another Day / Too $hort [Get In Where You Fit In] (album) 21GzqgubvWR6Iks9IbDmJE",
+    "Traveling / Axel J [Traveling] (single) 28HpN7HuwsdfnsSNXXEzF3",
+    "Travelling Forward / Emanuel Taborda [Travelling Forward] (single) 5x151pbKDuqNHcjxKvlHDr",
+    "Travelling Bedtime / Loup Jordan [Touch of Light] (single) 7Dl1wM77zbT95MVJbBNWCr",
+    "Travelling Story / The Mill Basin Band [Travelling Story] (single) 35U8EnZgLHlBzREzo6UGpC",
+    "You Need Me, I Don't Need You - Live at the Bedford / Ed Sheeran [5] (album) 2GGOQWJo7FGEQojc7baekK",
+    "You Need Me, I Don't Need You - Live at the Bedford / Ed Sheeran [Live at the Bedford] (album) 5rJDpFuffh8UFEKqvzCAZP",
+    "What Ya Wanna Do? / ICE-T [Colors] (compilation) 6bV7X5Y9yj7olITT9RQuKZ",
+    "Travellers / Tiril Brandt [Travellers] (single) 2fnMQIFKjoBEwcVQdXPPBQ",
+    "Get Back / Ludacris [Getting Ready Hip Hop Mix] (compilation) 60GUDgjsO8JDhoENgjob1C",
+    "Just Another Day / Too $hort [Get In Where You Fit In] (album) 21GzqgubvWR6Iks9IbDmJE"
+   ]
   },
   {
    "input": "LCD - Zorba's Dance",
@@ -1190,7 +1583,29 @@
   {
    "input": "Bamboo - The Strutt",
    "match": null,
-   "ov": "null"
+   "ov": "{\"artist\": \"Bamboo\", \"query\": \"The Strutt Bamboo\", \"title\": \"The Strutt\"}",
+   "candidates": [
+    "Bamboo Banga / M.I.A. [Kala] (album) 5CIe9u7lex3fxPmwWqrjo3",
+    "The House of Bamboo / Andy Williams [The Very Best Of...] (compilation) 6QcvxYZ8pxZ1zwODirvbHc",
+    "Yay Yomes (I took the drugs and the drugs are working) / BIG SIS [Nüe Griz] (album) 3QYxHf66uzi0IXbA1rS2IW",
+    "Van Vogue / Azealia Banks [1991 - EP] (single) 0ZB5g4RVky6RYFYgSz2Gg0",
+    "Bamboo Mist / Jade Spirit [Bamboo Mist] (single) 1MhO2c23sF4eHfxS4SB0KG",
+    "Bamboo / Golden After, hanaluv [Bamboo] (single) 4LlK7GhYx8oyNyOOtevND4",
+    "Bamboo Shade / Silent Sakura [Rain in Osaka] (album) 6mzjfca4mcie7CxYR8nLDs",
+    "96 F**kries / Jme [Integrity>] (album) 0Gah6uyku6xMDQR1VI3jKV",
+    "Nothing To It / June Haze [Nostalgia \" The Mixtape \"] (album) 4LA5DsWHDqQoF6ONdvVTIQ",
+    "Stranded / Kowloon Beats [Stranded] (single) 2ofdIIu2m4d7BSWly6r4ep",
+    "Bamboo Banga / M.I.A. [Kala] (album) 5CIe9u7lex3fxPmwWqrjo3",
+    "The House of Bamboo / Andy Williams [The Very Best Of...] (compilation) 6QcvxYZ8pxZ1zwODirvbHc",
+    "Yay Yomes (I took the drugs and the drugs are working) / BIG SIS [Nüe Griz] (album) 3QYxHf66uzi0IXbA1rS2IW",
+    "Van Vogue / Azealia Banks [1991 - EP] (single) 0ZB5g4RVky6RYFYgSz2Gg0",
+    "Bamboo Mist / Jade Spirit [Bamboo Mist] (single) 1MhO2c23sF4eHfxS4SB0KG",
+    "Bamboo / Golden After, hanaluv [Bamboo] (single) 4LlK7GhYx8oyNyOOtevND4",
+    "Bamboo Shade / Silent Sakura [Rain in Osaka] (album) 6mzjfca4mcie7CxYR8nLDs",
+    "96 F**kries / Jme [Integrity>] (album) 0Gah6uyku6xMDQR1VI3jKV",
+    "Nothing To It / June Haze [Nostalgia \" The Mixtape \"] (album) 4LA5DsWHDqQoF6ONdvVTIQ",
+    "Stranded / Kowloon Beats [Stranded] (single) 2ofdIIu2m4d7BSWly6r4ep"
+   ]
   },
   {
    "input": "DJ Rap - Bad Girl",
@@ -1208,17 +1623,69 @@
   {
    "input": "Blue Pearl - Naked in the Rain '98",
    "match": null,
-   "ov": "null"
+   "ov": "{\"artist\": \"Blue Pearl\", \"query\": \"Naked in the Rain '98 Blue Pearl\", \"title\": \"Naked in the Rain '98\"}",
+   "candidates": [
+    "Naked in the rain / Blue Pearl [Naked] (album) 05GK80CeRiM2qQ0HlNgQOS",
+    "Naked In The Rain - Extended Mix / Blue Pearl, Tyrrell [Naked In The Rain] (single) 1kas5Tmwjotnw1myAJPsqd",
+    "Naked in the Rain / Blake Foster [Naked in the Rain] (single) 3IhpaURGLvheXABGSxKMKg",
+    "Naked / Keala Settle [Naked] (single) 7oapqG8dlQs4xkoXJ0K38J",
+    "Naked Blue / Kakkmaddafakka [Diplomacy] (album) 7ysojc0jDwkvrlvpm7XsqM",
+    "English Love Affair / 5 Seconds of Summer [5 Seconds Of Summer] (album) 2Ep5yZhBqHfwg0Lj4BlNKb",
+    "Cold Reactor / Everything Everything [Cold Reactor] (single) 4HoOTJ8tM7ikMkEkoJTisX",
+    "The Blonde / TV Girl [French Exit] (album) 72cGBEqu7RitIOoACXYjfR",
+    "Silvera / Gojira [Magma] (album) 5uunXHE4kIW6uS4HWAXaOQ",
+    "Closer to the Truth / Tony Joe White [Closer to the Truth] (album) 7oPArT7AhiIaBg2VhuWv8u",
+    "Naked in the rain / Blue Pearl [Naked] (album) 05GK80CeRiM2qQ0HlNgQOS",
+    "Naked In The Rain - Extended Mix / Blue Pearl, Tyrrell [Naked In The Rain] (single) 1kas5Tmwjotnw1myAJPsqd",
+    "Naked in the Rain / Blake Foster [Naked in the Rain] (single) 3IhpaURGLvheXABGSxKMKg",
+    "Naked / Keala Settle [Naked] (single) 7oapqG8dlQs4xkoXJ0K38J",
+    "Naked Blue / Kakkmaddafakka [Diplomacy] (album) 7ysojc0jDwkvrlvpm7XsqM",
+    "English Love Affair / 5 Seconds of Summer [5 Seconds Of Summer] (album) 2Ep5yZhBqHfwg0Lj4BlNKb",
+    "Cold Reactor / Everything Everything [Cold Reactor] (single) 4HoOTJ8tM7ikMkEkoJTisX",
+    "The Blonde / TV Girl [French Exit] (album) 72cGBEqu7RitIOoACXYjfR",
+    "Silvera / Gojira [Magma] (album) 5uunXHE4kIW6uS4HWAXaOQ",
+    "Closer to the Truth / Tony Joe White [Closer to the Truth] (album) 7oPArT7AhiIaBg2VhuWv8u"
+   ]
   },
   {
    "input": "Pianoheadz - It's Over (Distortion)",
-   "match": null,
-   "ov": "null"
+   "match": {
+    "id": "6cT0WlT73H8Z7rWn1pKkZ8",
+    "title": "Distortion - It's Over Mix",
+    "artists": [
+     "The Pianoheadz"
+    ],
+    "album": "Distortion",
+    "score": 98
+   },
+   "ov": "{\"artist\": \"Pianoheadz\", \"query\": \"It's Over Pianoheadz\", \"title\": \"It's Over\"}"
   },
   {
    "input": "2 Unlimited - Wanna Get Up",
    "match": null,
-   "ov": "null"
+   "ov": "{\"artist\": \"2 Unlimited\", \"query\": \"Wanna Get Up 2 Unlimited\", \"title\": \"Wanna Get Up\"}",
+   "candidates": [
+    "Wanna Get Up (Karaoke Version) - Originally Performed By 2 Unlimited / Albert 2 Stone [Greatest Karaoke Hits, Vol. 310 (Karaoke Version)] (album) 66CDH5fTriAHmPnZy2AR2T",
+    "Wanna Get Up (Karaoke Version) - Originally Performed By 2 Unlimited / Albert 2 Stone [Greatest Karaoke Hits, Vol. 469 (Karaoke Version)] (album) 0ILR12bv9qqb3k7zqho9Td",
+    "Wanna Get Up (Karaoke Version) - Originally Performed By 2 Unlimited / Albert 2 Stone [Greatest Karaoke Hits, Vol. 87 (Karaoke Version)] (album) 6QJsK5UA5B5Yt1v6XNBYsl",
+    "Get Ready / 2 Unlimited [Get Ready] (album) 4tvOVmc2jorV20Z2hFDtDg",
+    "Twilight Zone / 2 Unlimited [Get Ready] (album) 78ePMYOtObETLaxVEVizXl",
+    "Wanna Get Up (Karaoke Version) - Originally Performed By 2 Unlimited / Albert 2 Stone [Greatest Karaoke Hits, Vol. 236 (Karaoke Version)] (album) 2cHW1SJIlDcHOr1Ta9yZie",
+    "Get Up! / Atom Smith, Alanna Lyes [Makin' Trouble] (album) 4FKODbcX9kfL3YpTxvMGGs",
+    "Wake Up / Spike [Best of Spike] (compilation) 1qPoOFUvcfU5nIWSYjtAtZ",
+    "mp3 / Merc! [music.mp3] (album) 6nlL8iG1r3fagmvFBqv9mO",
+    "mp3 / Merc! [music.mp3] (album) 4f8cqIuij7XEjZqOHsje6a",
+    "Wanna Get Up (Karaoke Version) - Originally Performed By 2 Unlimited / Albert 2 Stone [Greatest Karaoke Hits, Vol. 310 (Karaoke Version)] (album) 66CDH5fTriAHmPnZy2AR2T",
+    "Wanna Get Up (Karaoke Version) - Originally Performed By 2 Unlimited / Albert 2 Stone [Greatest Karaoke Hits, Vol. 469 (Karaoke Version)] (album) 0ILR12bv9qqb3k7zqho9Td",
+    "Wanna Get Up (Karaoke Version) - Originally Performed By 2 Unlimited / Albert 2 Stone [Greatest Karaoke Hits, Vol. 87 (Karaoke Version)] (album) 6QJsK5UA5B5Yt1v6XNBYsl",
+    "Get Ready / 2 Unlimited [Get Ready] (album) 4tvOVmc2jorV20Z2hFDtDg",
+    "Twilight Zone / 2 Unlimited [Get Ready] (album) 78ePMYOtObETLaxVEVizXl",
+    "Wanna Get Up (Karaoke Version) - Originally Performed By 2 Unlimited / Albert 2 Stone [Greatest Karaoke Hits, Vol. 236 (Karaoke Version)] (album) 2cHW1SJIlDcHOr1Ta9yZie",
+    "Get Up! / Atom Smith, Alanna Lyes [Makin' Trouble] (album) 4FKODbcX9kfL3YpTxvMGGs",
+    "Wake Up / Spike [Best of Spike] (compilation) 1qPoOFUvcfU5nIWSYjtAtZ",
+    "mp3 / Merc! [music.mp3] (album) 6nlL8iG1r3fagmvFBqv9mO",
+    "mp3 / Merc! [music.mp3] (album) 4f8cqIuij7XEjZqOHsje6a"
+   ]
   },
   {
    "input": "Camisra - Feel the Beat",
@@ -1236,7 +1703,29 @@
   {
    "input": "Clock - Rock Your Body",
    "match": null,
-   "ov": "null"
+   "ov": "{\"artist\": \"Clock\", \"query\": \"Rock Your Body Clock\", \"title\": \"Rock Your Body\"}",
+   "candidates": [
+    "Rock Your Body / Justin Timberlake [Justified] (album) 1AWQoqb9bSvzTjaLralEkT",
+    "Rock Your Body (Talk To Me) / Rare [Rock Your Body (Talk To Me)] (single) 1ZCv83cEqgSquYo7DL4Uwz",
+    "Power / Sophia Stel [the greatest album of all time] (album) 4AgFz88NHRADgVAV2MzOSq",
+    "Bodyclock / Sick Love [Champagne] (album) 0rJMmTWp05PsGnIB5dXTZI",
+    "Rock That Body / Tic-Tekk-Toe [Rock That Body] (single) 4zhvtwEHdx6ZfxOMiahg0e",
+    "Bodyclock / Sick Love [Bodyclock] (single) 1TORJOAgWVeZP0yGpH6nzh",
+    "Rock That Body / Black Eyed Peas [THE E.N.D. (THE ENERGY NEVER DIES) [International Version]] (album) 1cmQe4EYZI3J0dygdL701Q",
+    "Rock Your Body / Tae Sean [12 O'clock Midnight: Body of the Crime] (single) 0XOMciDhMKgHm0LUM349fG",
+    "Rock Around the Clock / The Countdown Kids [Let's Get Active! (Songs to Move Your Body To)] (album) 1IsxYTzT2cscaWNqd0HHxS",
+    "Rock That Body / Black Eyed Peas [hot girl agenda] (compilation) 6XJtQNTkTnwdhDvysxtHbO",
+    "Rock Your Body / Justin Timberlake [Justified] (album) 1AWQoqb9bSvzTjaLralEkT",
+    "Rock Your Body (Talk To Me) / Rare [Rock Your Body (Talk To Me)] (single) 1ZCv83cEqgSquYo7DL4Uwz",
+    "Power / Sophia Stel [the greatest album of all time] (album) 4AgFz88NHRADgVAV2MzOSq",
+    "Bodyclock / Sick Love [Champagne] (album) 0rJMmTWp05PsGnIB5dXTZI",
+    "Rock That Body / Tic-Tekk-Toe [Rock That Body] (single) 4zhvtwEHdx6ZfxOMiahg0e",
+    "Bodyclock / Sick Love [Bodyclock] (single) 1TORJOAgWVeZP0yGpH6nzh",
+    "Rock That Body / Black Eyed Peas [THE E.N.D. (THE ENERGY NEVER DIES) [International Version]] (album) 1cmQe4EYZI3J0dygdL701Q",
+    "Rock Your Body / Tae Sean [12 O'clock Midnight: Body of the Crime] (single) 0XOMciDhMKgHm0LUM349fG",
+    "Rock Around the Clock / The Countdown Kids [Let's Get Active! (Songs to Move Your Body To)] (album) 1IsxYTzT2cscaWNqd0HHxS",
+    "Rock That Body / Black Eyed Peas [hot girl agenda] (compilation) 6XJtQNTkTnwdhDvysxtHbO"
+   ]
   },
   {
    "input": "Jungle Brothers - I'll House You '98",
@@ -1256,7 +1745,29 @@
   {
    "input": "Jean Michel Jarre & Apollo 440 - Rendez-Vous 98",
    "match": null,
-   "ov": "null"
+   "ov": "{\"artist\": \"Jean Michel Jarre\", \"query\": \"Rendez-Vous 98 Jean Michel Jarre\", \"title\": \"Rendez-Vous 98\"}",
+   "candidates": [
+    "Rendez-Vous 4 - Live / Jean-Michel Jarre [Live In Bratislava] (album) 77dYwJOtZe5n3zRVEh3xNi",
+    "Second Rendez-Vous - 2015 Remaster / Jean-Michel Jarre [Rendez-Vous (2015 Remaster)] (album) 7rh2pReERr39VkvmVghLRC",
+    "Fourth Rendez-Vous - 2014 Remaster / Jean-Michel Jarre [Rendez-Vous (2015 Remaster)] (album) 6pCEorAVlw0zI7AlIA6JAG",
+    "Oxygène, Pt. 4 / Jean-Michel Jarre [Oxygène] (album) 4pbzF8W8RnqlN5epqkI1Qf",
+    "4th Rendez - Vous ('98) - Sound-a-like Cover originally by Jean Michel Jarre / Studio Group [Syntrance Part 1] (compilation) 1Thkuzas553HHgwQ1LDMOK",
+    "4th Rendez - Vous ('98) - Sound-a-like Cover originally by Jean Michel Jarre / Studio Group [Syntrance Part 1] (compilation) 6knwa5mB8YXy9Y6v2rtQan",
+    "Western Spaghetti / Luce [Première Phalange] (album) 2iSM1tVsFLPsQygkckDMyf",
+    "Tu dis que quoi / Meiway [Légende] (album) 4IYVLvMum8gIvmRIQu5DFZ",
+    "La Planète Sauvage / Futur Bandit [POST-APO, vol.1] (single) 0o2hP65ta1onfrhAEXhCyY",
+    "La Planète Sauvage / Futur Bandit [La Planète Sauvage] (single) 25gBGrGAAyeczRk7WRFWap",
+    "Rendez-Vous 4 - Live / Jean-Michel Jarre [Live In Bratislava] (album) 77dYwJOtZe5n3zRVEh3xNi",
+    "Second Rendez-Vous - 2015 Remaster / Jean-Michel Jarre [Rendez-Vous (2015 Remaster)] (album) 7rh2pReERr39VkvmVghLRC",
+    "Fourth Rendez-Vous - 2014 Remaster / Jean-Michel Jarre [Rendez-Vous (2015 Remaster)] (album) 6pCEorAVlw0zI7AlIA6JAG",
+    "Oxygène, Pt. 4 / Jean-Michel Jarre [Oxygène] (album) 4pbzF8W8RnqlN5epqkI1Qf",
+    "4th Rendez - Vous ('98) - Sound-a-like Cover originally by Jean Michel Jarre / Studio Group [Syntrance Part 1] (compilation) 1Thkuzas553HHgwQ1LDMOK",
+    "4th Rendez - Vous ('98) - Sound-a-like Cover originally by Jean Michel Jarre / Studio Group [Syntrance Part 1] (compilation) 6knwa5mB8YXy9Y6v2rtQan",
+    "Western Spaghetti / Luce [Première Phalange] (album) 2iSM1tVsFLPsQygkckDMyf",
+    "Tu dis que quoi / Meiway [Légende] (album) 4IYVLvMum8gIvmRIQu5DFZ",
+    "La Planète Sauvage / Futur Bandit [POST-APO, vol.1] (single) 0o2hP65ta1onfrhAEXhCyY",
+    "La Planète Sauvage / Futur Bandit [La Planète Sauvage] (single) 25gBGrGAAyeczRk7WRFWap"
+   ]
   },
   {
    "input": "Breakbeat Era - Breakbeat Era",
@@ -1287,7 +1798,29 @@
   {
    "input": "187 Lockdown - Gunman",
    "match": null,
-   "ov": "null"
+   "ov": "{\"artist\": \"187 Lockdown\", \"query\": \"Gunman 187 Lockdown\", \"title\": \"Gunman\"}",
+   "candidates": [
+    "Lockdown / Bratnick [Lockdown] (single) 51eEvAl5exyH8SlcZj5Wcc",
+    "Lockdown - 10 Years Anniversary Version / Genetikk [Foetus (10 Years Anniversary Edition)] (album) 3gUwLv0JrO51NYWXc6Xfv8",
+    "Lockdown / Mr Rawlings [Lockdown] (single) 5bNcAFLooWXAdaT1b7cb3B",
+    "MMXX / Flying Ant [MMXX] (single) 2xzD6SSQrSHGCl87NlMsng",
+    "Surveillance / The Kidd Rizz [Mental Defective (20th Anniversary Crystal Lake Edition)] (album) 1ViiuOl9tUsmVL1jtPRU7N",
+    "Boom / Fully Bad, BrRiYa [Boom] (single) 5RuxSEwRP61SSeTRXC3yY3",
+    "Lockige Brusthaare / SSIO [0,9 (Deluxe Version)] (album) 5rSlBqfoJSG9lvmHKlZZB2",
+    "Hot Metal - 1 / Hazard Poshgad [Hot Metal] (single) 3bcDcJPwCH1OpvQ3433TJa",
+    "Anuh You Alone / Sandoson [HAWNTED YEH] (album) 4SukmkJlRnXCv0Ma0fY6hX",
+    "Anuh You Alone / Sandoson [Anuh You Alone] (single) 7kWqA0lodMkVT93KgeaBdL",
+    "Lockdown / Bratnick [Lockdown] (single) 51eEvAl5exyH8SlcZj5Wcc",
+    "Lockdown - 10 Years Anniversary Version / Genetikk [Foetus (10 Years Anniversary Edition)] (album) 3gUwLv0JrO51NYWXc6Xfv8",
+    "Lockdown / Mr Rawlings [Lockdown] (single) 5bNcAFLooWXAdaT1b7cb3B",
+    "MMXX / Flying Ant [MMXX] (single) 2xzD6SSQrSHGCl87NlMsng",
+    "Surveillance / The Kidd Rizz [Mental Defective (20th Anniversary Crystal Lake Edition)] (album) 1ViiuOl9tUsmVL1jtPRU7N",
+    "Boom / Fully Bad, BrRiYa [Boom] (single) 5RuxSEwRP61SSeTRXC3yY3",
+    "Lockige Brusthaare / SSIO [0,9 (Deluxe Version)] (album) 5rSlBqfoJSG9lvmHKlZZB2",
+    "Hot Metal - 1 / Hazard Poshgad [Hot Metal] (single) 3bcDcJPwCH1OpvQ3433TJa",
+    "Anuh You Alone / Sandoson [HAWNTED YEH] (album) 4SukmkJlRnXCv0Ma0fY6hX",
+    "Anuh You Alone / Sandoson [Anuh You Alone] (single) 7kWqA0lodMkVT93KgeaBdL"
+   ]
   },
   {
    "input": "Ultra Nate - New Kind of Medicine",
@@ -1305,12 +1838,42 @@
   {
    "input": "Energy 52 - Cafe Del Mar '98",
    "match": null,
-   "ov": "null"
+   "ov": "{\"artist\": \"Energy 52\", \"query\": \"Cafe Del Mar '98 Energy 52\", \"title\": \"Cafe Del Mar '98\"}",
+   "candidates": [
+    "Café Del Mar - Three 'N One Radio Edit / Energy 52, Three 'N One [Café Del Mar: The Best of the Remixes] (single) 791WQUn8PePLamJVPgGKZC",
+    "Café Del Mar - Three 'n One Remix - 30 Years Anniversary Vinyl Remaster [Remastered] / Energy 52, Three 'N One [Café Del Mar (30 Years Anniversary)] (album) 3CleFb6zdsgndKKHgE3DJc",
+    "Café Del Mar - DJ Kid Paul Mix - 30 Years Anniversary Vinyl Remaster [Remastered] / Energy 52, DJ Kid Paul [Café Del Mar (30 Years Anniversary)] (album) 727wee9AiCy3J11LOEDdwI",
+    "Café Del Mar - Three 'N One Radio Edit / Energy 52, Three 'N One [Café Del Mar (The Anthems Edits)] (album) 2w9Yfj0FcyKcPCIkzsRSwD",
+    "Cafe Del Mar - Radio Edit / Beat Service [Cafe Del Mar] (single) 0iU4ypiP2d3y08cW2kLqeb",
+    "On Fire / Terry Oldfield [ON Fire] (album) 7F0AGWuPrXqwaR497CaWvq",
+    "Closure / Txemokis [Closure] (single) 7qjYnhA2WoGqoE37O5kGgp",
+    "Grita Gol (Seleccion Colombia) / Kleys [Grita Gol (Seleccion Colombia)] (single) 4AjbVKgg8p39zXPiBcTP9Y",
+    "Cantantes / C-Kan [Antes de Todo (Deluxe Edition)] (album) 3Jrdxe0jVyKUCED56bdEec",
+    "Cantantes / C-Kan [Antes de Todo] (album) 224Bc7DxpTo1vFy3hOL6jt",
+    "Café Del Mar - Three 'N One Radio Edit / Energy 52, Three 'N One [Café Del Mar: The Best of the Remixes] (single) 791WQUn8PePLamJVPgGKZC",
+    "Café Del Mar - Three 'n One Remix - 30 Years Anniversary Vinyl Remaster [Remastered] / Energy 52, Three 'N One [Café Del Mar (30 Years Anniversary)] (album) 3CleFb6zdsgndKKHgE3DJc",
+    "Café Del Mar - DJ Kid Paul Mix - 30 Years Anniversary Vinyl Remaster [Remastered] / Energy 52, DJ Kid Paul [Café Del Mar (30 Years Anniversary)] (album) 727wee9AiCy3J11LOEDdwI",
+    "Café Del Mar - Three 'N One Radio Edit / Energy 52, Three 'N One [Café Del Mar (The Anthems Edits)] (album) 2w9Yfj0FcyKcPCIkzsRSwD",
+    "Cafe Del Mar - Radio Edit / Beat Service [Cafe Del Mar] (single) 0iU4ypiP2d3y08cW2kLqeb",
+    "On Fire / Terry Oldfield [ON Fire] (album) 7F0AGWuPrXqwaR497CaWvq",
+    "Closure / Txemokis [Closure] (single) 7qjYnhA2WoGqoE37O5kGgp",
+    "Grita Gol (Seleccion Colombia) / Kleys [Grita Gol (Seleccion Colombia)] (single) 4AjbVKgg8p39zXPiBcTP9Y",
+    "Cantantes / C-Kan [Antes de Todo (Deluxe Edition)] (album) 3Jrdxe0jVyKUCED56bdEec",
+    "Cantantes / C-Kan [Antes de Todo] (album) 224Bc7DxpTo1vFy3hOL6jt"
+   ]
   },
   {
    "input": "Echobeatz - Mas Que Nada",
-   "match": null,
-   "ov": "null"
+   "match": {
+    "id": "3GMBLmCEomGJI8WRY35gTq",
+    "title": "Mas Que Nada - Radio Mix",
+    "artists": [
+     "Echobeatz"
+    ],
+    "album": "90s Pop",
+    "score": 98
+   },
+   "ov": "{\"artist\": \"Echobeatz\", \"query\": \"Mas Que Nada Echobeatz\", \"title\": \"Mas Que Nada\"}"
   },
   {
    "input": "Jamiroquai - Deeper Underground",
@@ -1382,17 +1945,71 @@
   {
    "input": "D'Menace - Deep Menace",
    "match": null,
-   "ov": "null"
+   "ov": "{\"artist\": \"D'Menace\", \"query\": \"Deep Menace D'Menace\", \"title\": \"Deep Menace\"}",
+   "candidates": [
+    "What Time Is Love (Live at SSL Mix) / Lifelike, Kris Menace [What Time Is Love (Live at SSL Mix)] (single) 0jnijxJf7sXenRwDw8ElIc",
+    "Discopolis / Lifelike, Kris Menace [Deeper Sessions] (compilation) 79d0Fkiixa7JJ6Av8UdmY2",
+    "TRAP and ROB / Menace Monroe [TRAP and ROB] (single) 25tN0uv8VSuBdrFh6aHOsM",
+    "Hit 'Em Up - Single Version / 2Pac, Outlawz [Greatest Hits] (compilation) 0Z2J91b2iTGLVTZC4fKgxf",
+    "You Know How We Do It / Ice Cube [Lethal Injection] (album) 2Ih217RCGAmyQR68Nn7Cqo",
+    "DEEP IN MURKY WATERZ / 99zed, Saliva Grey [Menace 2 Society Vol. IV] (single) 61kTDqRaOolhW67tn1A4gA",
+    "Rodeo (Remix) / Lah Pat, Flo Milli [Rodeo (Remix)] (single) 035MzEbx4z2DxuRDymHXbv",
+    "Deep Within / Myndwave [Deep Within] (single) 2WFu8XUUB4XBchRYrx0FxN",
+    "Silent Approach / Damzz [Recency Bias V4] (single) 4m50P9Q09O5W5ngsGVqf4B",
+    "Gentle Descent / Deep Aphelion [Gentle Descent] (single) 7snJOE4iEtb1zGItTDjAQS",
+    "What Time Is Love (Live at SSL Mix) / Lifelike, Kris Menace [What Time Is Love (Live at SSL Mix)] (single) 0jnijxJf7sXenRwDw8ElIc",
+    "Discopolis / Lifelike, Kris Menace [Deeper Sessions] (compilation) 79d0Fkiixa7JJ6Av8UdmY2",
+    "TRAP and ROB / Menace Monroe [TRAP and ROB] (single) 25tN0uv8VSuBdrFh6aHOsM",
+    "Hit 'Em Up - Single Version / 2Pac, Outlawz [Greatest Hits] (compilation) 0Z2J91b2iTGLVTZC4fKgxf",
+    "You Know How We Do It / Ice Cube [Lethal Injection] (album) 2Ih217RCGAmyQR68Nn7Cqo",
+    "DEEP IN MURKY WATERZ / 99zed, Saliva Grey [Menace 2 Society Vol. IV] (single) 61kTDqRaOolhW67tn1A4gA",
+    "Rodeo (Remix) / Lah Pat, Flo Milli [Rodeo (Remix)] (single) 035MzEbx4z2DxuRDymHXbv",
+    "Deep Within / Myndwave [Deep Within] (single) 2WFu8XUUB4XBchRYrx0FxN",
+    "Silent Approach / Damzz [Recency Bias V4] (single) 4m50P9Q09O5W5ngsGVqf4B",
+    "Gentle Descent / Deep Aphelion [Gentle Descent] (single) 7snJOE4iEtb1zGItTDjAQS"
+   ]
   },
   {
    "input": "Baby Bumps - Burning",
    "match": null,
-   "ov": "null"
+   "ov": "{\"artist\": \"Baby Bumps\", \"query\": \"Burning Baby Bumps\", \"title\": \"Burning\"}",
+   "candidates": [
+    "House On Fire / Sia [This Is Acting (Deluxe Version)] (album) 2dMmMkZ7SEqFbzTJx4DijY",
+    "Burnin' Up / Chris Watson [Burnin' Up] (single) 41XTdfdi6AJXCQ8P34Undd",
+    "Clean / Sneaker Pimps [Tesko Suicide] (single) 5ikqCumCAKTfWvZK6RE8xe",
+    "Burning / montatata [Burning] (single) 4JfxnUiDNcJoThy0yxi4dq",
+    "Burning Down the House - 2005 Remaster / Talking Heads [Speaking in Tongues (Deluxe Version)] (album) 3yO1OjqT59JyjHaQZcCYDX",
+    "Burning Down the House / Talking Heads [Burning Down the House / I Get Wild / Wild Gravity] (single) 2VNfJpwdEQBLyXajaa6LWT",
+    "Back for More / Glassio [Back for More] (single) 4Tp6wBCcwjnxCOafmuYYfN",
+    "FORSAKEN / Netty Parker [FORSAKEN] (single) 6vTsmebNak0oU9omEO2YFM",
+    "FORSAKEN / Netty Parker [SUMMER BABIES] (single) 3TYoRNiVRAx4a7kY5Or4e8",
+    "Burn / Phonotic [Burn] (single) 1Bq9sTSKRSPscVv0FcZwnX",
+    "House On Fire / Sia [This Is Acting (Deluxe Version)] (album) 2dMmMkZ7SEqFbzTJx4DijY",
+    "Burnin' Up / Chris Watson [Burnin' Up] (single) 41XTdfdi6AJXCQ8P34Undd",
+    "Clean / Sneaker Pimps [Tesko Suicide] (single) 5ikqCumCAKTfWvZK6RE8xe",
+    "Burning / montatata [Burning] (single) 4JfxnUiDNcJoThy0yxi4dq",
+    "Burning Down the House - 2005 Remaster / Talking Heads [Speaking in Tongues (Deluxe Version)] (album) 3yO1OjqT59JyjHaQZcCYDX",
+    "Burning Down the House / Talking Heads [Burning Down the House / I Get Wild / Wild Gravity] (single) 2VNfJpwdEQBLyXajaa6LWT",
+    "Back for More / Glassio [Back for More] (single) 4Tp6wBCcwjnxCOafmuYYfN",
+    "FORSAKEN / Netty Parker [FORSAKEN] (single) 6vTsmebNak0oU9omEO2YFM",
+    "FORSAKEN / Netty Parker [SUMMER BABIES] (single) 3TYoRNiVRAx4a7kY5Or4e8",
+    "Burn / Phonotic [Burn] (single) 1Bq9sTSKRSPscVv0FcZwnX"
+   ]
   },
   {
    "input": "Lucid - I Can't Help Myself",
-   "match": null,
-   "ov": "null"
+   "match": {
+    "id": "6EsAr1J6F1Whk0vUPSoAso",
+    "title": "I Cant Help Myself - Mark Lucid Vs. Kenny Hayes Edit",
+    "artists": [
+     "Lucid",
+     "Mark Lucid",
+     "Kenny Hayes"
+    ],
+    "album": "I Can't Help Myself (Remixes)",
+    "score": 98
+   },
+   "ov": "{\"artist\": \"Lucid\", \"query\": \"I Can't Help Myself Lucid\", \"title\": \"I Can't Help Myself\"}"
   },
   {
    "input": "Apollo 440 - Lost in Space",
@@ -1464,7 +2081,29 @@
   {
    "input": "Tzant - Bounce with the Massive",
    "match": null,
-   "ov": "null"
+   "ov": "{\"artist\": \"Tzant\", \"query\": \"Bounce with the Massive Tzant\", \"title\": \"Bounce with the Massive\"}",
+   "candidates": [
+    "Mo Bounce / Iggy Azalea [Mo Bounce] (single) 57nIrfsmlBYZO5fs4gbo0f",
+    "Orla / nimino [Orla] (single) 0VFmkwR6SCmT7TIJThlCn9",
+    "Panic / Vybz Kartel, Shenseea [Panic] (single) 3n9KcMNRaUluDxwKzZAVA8",
+    "Move Ya Body / Nina Sky, Jabba [Nina Sky] (album) 2ndnVdR8si7CW9T8vJRHyW",
+    "BOUNCE / Mutilator [Rave Reactor EP] (single) 76FPQrAihv0hcGvt2OxN8U",
+    "Bounce / FSDW, Uwaukh, Empyre One, LIZEA [Bounce] (single) 6NRQDzdKjqLvovEJcWmYXM",
+    "Too Slick (Remix) / Pete & Bas, Method Man [Too Slick (Remix)] (single) 4aGQVbdKcumEVAhSxmkpSt",
+    "BOUNCE / Mutilator [BOUNCE] (single) 42TBWQxkdP9BvW1wGwW4Gp",
+    "Bounce On Me / LNY TNZ, Chicago Zone [Bounce On Me] (single) 22bkgrSsCt9ZXSPSbQpWEH",
+    "Bounce Like / Trenom [Bounce Like] (single) 1G1Dc9lvbmKtfwBiciMTE4",
+    "Mo Bounce / Iggy Azalea [Mo Bounce] (single) 57nIrfsmlBYZO5fs4gbo0f",
+    "Orla / nimino [Orla] (single) 0VFmkwR6SCmT7TIJThlCn9",
+    "Panic / Vybz Kartel, Shenseea [Panic] (single) 3n9KcMNRaUluDxwKzZAVA8",
+    "Move Ya Body / Nina Sky, Jabba [Nina Sky] (album) 2ndnVdR8si7CW9T8vJRHyW",
+    "BOUNCE / Mutilator [Rave Reactor EP] (single) 76FPQrAihv0hcGvt2OxN8U",
+    "Bounce / FSDW, Uwaukh, Empyre One, LIZEA [Bounce] (single) 6NRQDzdKjqLvovEJcWmYXM",
+    "Too Slick (Remix) / Pete & Bas, Method Man [Too Slick (Remix)] (single) 4aGQVbdKcumEVAhSxmkpSt",
+    "BOUNCE / Mutilator [BOUNCE] (single) 42TBWQxkdP9BvW1wGwW4Gp",
+    "Bounce On Me / LNY TNZ, Chicago Zone [Bounce On Me] (single) 22bkgrSsCt9ZXSPSbQpWEH",
+    "Bounce Like / Trenom [Bounce Like] (single) 1G1Dc9lvbmKtfwBiciMTE4"
+   ]
   },
   {
    "input": "Gala - Come Into My Life",
@@ -1559,7 +2198,29 @@
   {
    "input": "Jocelyn Brown - Ain't No Mountain High Enough",
    "match": null,
-   "ov": "null"
+   "ov": "{\"artist\": \"Jocelyn Brown\", \"query\": \"Ain't No Mountain High Enough Jocelyn Brown\", \"title\": \"Ain't No Mountain High Enough\"}",
+   "candidates": [
+    "Ain't No Mountain High Enough - Jax Jones Remix / Cascada, Jax Jones [Ain't No Mountain High Enough (Jax Jones Remix)] (single) 0PBtJBbPvkMqPDql30Ig7i",
+    "Ain't No Mountain High Enough / Diana Ross [Diamond Diana: The Legacy Collection] (compilation) 1KbuhBnzMHp4eq1q6flhWd",
+    "Ain't No Mountain High Enough / Marvin Gaye, Tammi Terrell [United] (album) 7tqhbajSfrz2F7E1Z75ASX",
+    "Ain't No Mountain High Enough / Andrew Strong [Out Of Time] (album) 03OILtbDZvJTMCPX0aDQm9",
+    "Ain't No Mountain High Enough / CYRIL [To The World] (single) 5hg6mJBpptifzsKo8EVzjT",
+    "Ain't No Mountain High Enough / Marvin Gaye, Tammi Terrell [Gold] (compilation) 0Z5rLOv4Mqc4hKZ1dPjODv",
+    "Ain't No Mountain High Enough / Emily Dawn, Sandy Beach, Sunset Chasers [Ain't No Mountain High Enough] (single) 75k3dk6AaOA8ShmhxcxYh1",
+    "Ain't No Mountain High Enough - Mono / Marvin Gaye, Tammi Terrell [Anthology: The Best Of Marvin Gaye] (compilation) 76resiPGue5Cum9rLUKCj0",
+    "Ain't No Mountain High Enough / Marvin Gaye, Tammi Terrell [The Complete Duets] (compilation) 3RWoeilClKoQOZuoG9ennq",
+    "Crown / Anderson .Paak, Cordae [Heavy Is The Crown] (album) 2imgEKscNLv6OKGP1HUckh",
+    "Ain't No Mountain High Enough - Jax Jones Remix / Cascada, Jax Jones [Ain't No Mountain High Enough (Jax Jones Remix)] (single) 0PBtJBbPvkMqPDql30Ig7i",
+    "Ain't No Mountain High Enough / Diana Ross [Diamond Diana: The Legacy Collection] (compilation) 1KbuhBnzMHp4eq1q6flhWd",
+    "Ain't No Mountain High Enough / Marvin Gaye, Tammi Terrell [United] (album) 7tqhbajSfrz2F7E1Z75ASX",
+    "Ain't No Mountain High Enough / Andrew Strong [Out Of Time] (album) 03OILtbDZvJTMCPX0aDQm9",
+    "Ain't No Mountain High Enough / CYRIL [To The World] (single) 5hg6mJBpptifzsKo8EVzjT",
+    "Ain't No Mountain High Enough / Marvin Gaye, Tammi Terrell [Gold] (compilation) 0Z5rLOv4Mqc4hKZ1dPjODv",
+    "Ain't No Mountain High Enough / Emily Dawn, Sandy Beach, Sunset Chasers [Ain't No Mountain High Enough] (single) 75k3dk6AaOA8ShmhxcxYh1",
+    "Ain't No Mountain High Enough - Mono / Marvin Gaye, Tammi Terrell [Anthology: The Best Of Marvin Gaye] (compilation) 76resiPGue5Cum9rLUKCj0",
+    "Ain't No Mountain High Enough / Marvin Gaye, Tammi Terrell [The Complete Duets] (compilation) 3RWoeilClKoQOZuoG9ennq",
+    "Crown / Anderson .Paak, Cordae [Heavy Is The Crown] (album) 2imgEKscNLv6OKGP1HUckh"
+   ]
   },
   {
    "input": "Storm - Storm",
@@ -1643,7 +2304,29 @@
   {
    "input": "Truce - Eyes Don't Lie",
    "match": null,
-   "ov": "null"
+   "ov": "{\"artist\": \"Truce\", \"query\": \"Eyes Don't Lie Truce\", \"title\": \"Eyes Don't Lie\"}",
+   "candidates": [
+    "eyes don't lie / Isabel LaRosa [eyes don't lie] (single) 2GWCZJWundoYi5IloWIgTX",
+    "Eyes Don't Lie / Rico Vindicta [Eyes Don't Lie] (single) 3aXSUx17LWUKrxn12DfWs7",
+    "How Much Longer Must We Fight / Ryal [How Much Longer Must We Fight] (single) 7i32OTPePA7K7Xt8C9SpFF",
+    "The Way You Move / JayDon [The Way You Move] (single) 3Eu9tmJEAEMmnD2WxUbHHi",
+    "DJ Got Us Fallin' In Love (feat. Pitbull) / USHER, Pitbull [Raymond v Raymond (Expanded Edition)] (album) 4356Typ82hUiFAynbLYbPn",
+    "eyes don't lie / Glarity [eyes don't lie] (single) 1RlU7IdpVyfu5QC9MJG7dQ",
+    "Butterflies / Mac Miller [Butterflies] (single) 3lF4ZPLhWIfbiR2G74PGdn",
+    "Worth It / Corbin [Cyberpunk: Edgerunners 2 (Original Series Soundtrack)] (compilation) 3wWEo3XUr7mlzjVdUndGjY",
+    "Truce / onultape [House Blend] (album) 0jvKsNGY1ocJhBy4be0UlZ",
+    "Blue Hour Drive / _Morfema [Age of the Absurd] (album) 2GwaaQpaUnDGevE9MAa9Fw",
+    "eyes don't lie / Isabel LaRosa [eyes don't lie] (single) 2GWCZJWundoYi5IloWIgTX",
+    "Eyes Don't Lie / Rico Vindicta [Eyes Don't Lie] (single) 3aXSUx17LWUKrxn12DfWs7",
+    "How Much Longer Must We Fight / Ryal [How Much Longer Must We Fight] (single) 7i32OTPePA7K7Xt8C9SpFF",
+    "The Way You Move / JayDon [The Way You Move] (single) 3Eu9tmJEAEMmnD2WxUbHHi",
+    "DJ Got Us Fallin' In Love (feat. Pitbull) / USHER, Pitbull [Raymond v Raymond (Expanded Edition)] (album) 4356Typ82hUiFAynbLYbPn",
+    "eyes don't lie / Glarity [eyes don't lie] (single) 1RlU7IdpVyfu5QC9MJG7dQ",
+    "Butterflies / Mac Miller [Butterflies] (single) 3lF4ZPLhWIfbiR2G74PGdn",
+    "Worth It / Corbin [Cyberpunk: Edgerunners 2 (Original Series Soundtrack)] (compilation) 3wWEo3XUr7mlzjVdUndGjY",
+    "Truce / onultape [House Blend] (album) 0jvKsNGY1ocJhBy4be0UlZ",
+    "Blue Hour Drive / _Morfema [Age of the Absurd] (album) 2GwaaQpaUnDGevE9MAa9Fw"
+   ]
   },
   {
    "input": "Electrasy - Morning Afterglow",
@@ -1686,8 +2369,16 @@
   },
   {
    "input": "Tin Tin Out feat. Shelley Nelson - Sometimes",
-   "match": null,
-   "ov": "null"
+   "match": {
+    "id": "56LYMuIIHRlQ0si4Gy8mbp",
+    "title": "Sometimes - Acoustic Version",
+    "artists": [
+     "Tin Tin Out"
+    ],
+    "album": "Eleven To Fly",
+    "score": 98
+   },
+   "ov": "{\"artist\": \"Tin Tin Out\", \"query\": \"Sometimes Tin Tin Out\", \"title\": \"Sometimes\"}"
   },
   {
    "input": "Dario G - Sunmachine",
@@ -1774,13 +2465,43 @@
   },
   {
    "input": "Sundance - Sundance '98",
-   "match": null,
-   "ov": "null"
+   "match": {
+    "id": "66BG6BsPAw2fLVFpzU03h6",
+    "title": "Sundance - 98 Remix",
+    "artists": [
+     "Sundance"
+    ],
+    "album": "Sundance 2015",
+    "score": 98
+   },
+   "ov": "{\"artist\": \"Sundance\", \"query\": \"Sundance '98 Sundance\", \"title\": \"Sundance '98\"}"
   },
   {
    "input": "Cevin Fisher's Big Freak - The Freaks Come Out",
    "match": null,
-   "ov": "null"
+   "ov": "{\"artist\": \"Cevin Fisher's Big Freak\", \"query\": \"The Freaks Come Out Cevin Fisher's Big Freak\", \"title\": \"The Freaks Come Out\"}",
+   "candidates": [
+    "The Freaks Come Out - Nicole Moudaber Remix / Cevin Fisher, Nicole Moudaber [The Freaks Come Out (Nicole Moudaber Remix)] (single) 4SCtgLFDA01VNYSVZ5LMGT",
+    "The Freaks Come Out - Tedd Patterson Remix / Cevin Fisher, Tedd Patterson [The Freaks Come Out (Tedd Patterson Remix)] (single) 2mVmyEo7Sr46teE4Ycj6gg",
+    "LA Monster / The Game, Kanye West [The Documentary III] (album) 1qm3M8J8lssVFLahS12OAE",
+    "Outside / Cardi B [Outside] (single) 139nLHDFZNr3anx8CpUy7u",
+    "Don't Cha / The Pussycat Dolls, Busta Rhymes [PCD Forever (Deluxe Edition)] (album) 7274JsvASRGGu93GDBwvyR",
+    "Outside / Cardi B [AM I THE DRAMA? (Beat Edition)] (album) 7kPfYWVMd3vifrji4ADsw5",
+    "After Midnight / Travie McCoy [Lazarus] (album) 0icTqKKKaSuOPUf4j0nVMv",
+    "How Many Mics / Fugees, Ms. Lauryn Hill, Wyclef Jean, Pras [The Score (Expanded Edition)] (album) 2lOnbK3gm1N6keYkUD3mis",
+    "How Many Mics / Fugees, Ms. Lauryn Hill, Wyclef Jean, Pras [The Score] (album) 744EpSVAucany6CWpwTedz",
+    "Lucky One / Furious Clown [Herbst Chillout] (compilation) 1KPZjdwiwSip7R5epQBMWQ",
+    "The Freaks Come Out - Nicole Moudaber Remix / Cevin Fisher, Nicole Moudaber [The Freaks Come Out (Nicole Moudaber Remix)] (single) 4SCtgLFDA01VNYSVZ5LMGT",
+    "The Freaks Come Out - Tedd Patterson Remix / Cevin Fisher, Tedd Patterson [The Freaks Come Out (Tedd Patterson Remix)] (single) 2mVmyEo7Sr46teE4Ycj6gg",
+    "LA Monster / The Game, Kanye West [The Documentary III] (album) 1qm3M8J8lssVFLahS12OAE",
+    "Outside / Cardi B [Outside] (single) 139nLHDFZNr3anx8CpUy7u",
+    "Don't Cha / The Pussycat Dolls, Busta Rhymes [PCD Forever (Deluxe Edition)] (album) 7274JsvASRGGu93GDBwvyR",
+    "Outside / Cardi B [AM I THE DRAMA? (Beat Edition)] (album) 7kPfYWVMd3vifrji4ADsw5",
+    "After Midnight / Travie McCoy [Lazarus] (album) 0icTqKKKaSuOPUf4j0nVMv",
+    "How Many Mics / Fugees, Ms. Lauryn Hill, Wyclef Jean, Pras [The Score (Expanded Edition)] (album) 2lOnbK3gm1N6keYkUD3mis",
+    "How Many Mics / Fugees, Ms. Lauryn Hill, Wyclef Jean, Pras [The Score] (album) 744EpSVAucany6CWpwTedz",
+    "Lucky One / Furious Clown [Herbst Chillout] (compilation) 1KPZjdwiwSip7R5epQBMWQ"
+   ]
   },
   {
    "input": "Los Umbrellos - No Tengo Dinero",
@@ -1959,7 +2680,29 @@
   {
    "input": "Spacedust - Gym and Tonic",
    "match": null,
-   "ov": "null"
+   "ov": "{\"artist\": \"Spacedust\", \"query\": \"Spacedust Gym and Tonic\", \"title\": \"Gym and Tonic\"}",
+   "candidates": [
+    "Space / Bronik Beats [Feeling] (album) 2urH0aBZCILj7Ek51VuqlL",
+    "Inhaler / Bru-C [Inhaler] (single) 4fKqV9sfbBA6GWSr5rG2Mb",
+    "Bruce Wayne / Bugzy Malone [King Of The North] (album) 2nJujuhYIcdVue7sNeZUq9",
+    "Nerve / ...Minati [R88] (album) 0mp2fd6hwCQWRrGKZCHTVy",
+    "Birth Ctrl Alt Delete / Family Values Slaughterhouse [Heavens Gore] (album) 57lQXBhBLroqLWYoCgP98A",
+    "Space / Mirko Milano [Space] (single) 6Lz4bfXAMdh12MOpkWqi1K",
+    "Bruce Wayne / Bugzy Malone [Bruce Wayne] (single) 0qdNzSkWP51sONknELhhiV",
+    "SPACED OUT / LJ VALENTINO [SPACED OUT] (single) 0Hl6l4ZuVwhIuCU8QCAQxn",
+    "MAKE IT STOP / Andy Mineo, Wordsplayed, Magic & Bird [MAGIC & BIRD 2: WHAT A RUSH!] (album) 2wBfknzyNbpzDeg0SUmgtb",
+    "Dreaming in Reverse / Spatia Sonica [Dreaming in Reverse] (single) 6CFIGZ4ZX5DNXC0QJPUSMA",
+    "Bruce Wayne / Bugzy Malone [King Of The North] (album) 2nJujuhYIcdVue7sNeZUq9",
+    "Dysthymia / Kalte Steine [Dysthymia] (single) 10tbVLMADCAWrUqVPbITBj",
+    "Nerve / ...Minati [R88] (album) 0mp2fd6hwCQWRrGKZCHTVy",
+    "Bruce Wayne / Bugzy Malone [Bruce Wayne] (single) 0qdNzSkWP51sONknELhhiV",
+    "Birth Ctrl Alt Delete / Family Values Slaughterhouse [Heavens Gore] (album) 57lQXBhBLroqLWYoCgP98A",
+    "Inhaler / Bru-C [Inhaler] (single) 4fKqV9sfbBA6GWSr5rG2Mb",
+    "Euphoric Obsession / Tony Housemaster [Your Love Is Addicting] (single) 7zFU7914iQsLrnckBseOdw",
+    "Dreaming in Reverse / Spatia Sonica [Dreaming in Reverse] (single) 6CFIGZ4ZX5DNXC0QJPUSMA",
+    "MAKE IT STOP / Andy Mineo, Wordsplayed, Magic & Bird [MAGIC & BIRD 2: WHAT A RUSH!] (album) 2wBfknzyNbpzDeg0SUmgtb",
+    "FILE CORRUPTED / MonZiOh [MZOSZN] (album) 2buKfoSR5wUUYTVvfVxwco"
+   ]
   },
   {
    "input": "Kele Le Roc - Little Bit of Lovin'",
@@ -1989,8 +2732,16 @@
   },
   {
    "input": "M People - Testify",
-   "match": null,
-   "ov": "null"
+   "match": {
+    "id": "5dGv4FXZZXETFI3Co4uacD",
+    "title": "Testify - Radio Edit",
+    "artists": [
+     "M People"
+    ],
+    "album": "The Best Of M People",
+    "score": 98
+   },
+   "ov": "{\"artist\": \"M People\", \"query\": \"Testify M People\", \"title\": \"Testify\"}"
   },
   {
    "input": "Touch And Go - Would You...?",
@@ -2118,7 +2869,29 @@
   {
    "input": "Stars on 54 - If You Could Read My Mind",
    "match": null,
-   "ov": "null"
+   "ov": "{\"artist\": \"Stars on 54\", \"query\": \"If You Could Read My Mind Stars on 54\", \"title\": \"If You Could Read My Mind\"}",
+   "candidates": [
+    "If You Could Read My Mind (From \"Stars On 54\") / The Film Band [Música de Cine - Musicales] (album) 78ICW6vtTWVCgWawlhVU87",
+    "If You Could Read My Mind / Ultra Naté, Amber, Jocelyn Enriquez [If You Could Read My Mind] (single) 4l4s3IARxPjby8OOaRrFbg",
+    "If You Could Read My Mind / Gordon Lightfoot [If You Could Read My Mind] (album) 57ct8jKi6trntXiRV0NnXi",
+    "If You Could Read My Mind (Stars On 54 (In the Style of Ultra Nate Amber / Ameritz - Karaoke [Karaoke - In the Style of Ultra Nate] (single) 5E1Y5veuBGfNTFBfwcq6fV",
+    "If You Could Read My Mind (In the Style of Stars on 54) - Demo Vocal Version / ProSource Karaoke [If You Could Read My Mind (In the Style of Stars on 54) [Karaoke Version] - Single] (single) 5d7FINUZ4G4vpeBlgFEE7R",
+    "If You Could Read My Mind (In the Style of Stars on 54) - Instrumental Only / ProSource Karaoke [If You Could Read My Mind (In the Style of Stars on 54) [Karaoke Version] - Single] (single) 5JTzzO14RdIJAhhSCZeUPY",
+    "Unwritten / Natasha Bedingfield [Unwritten] (album) 3U5JVgI2x4rDyHGObzJfNf",
+    "Crush - Stripped / Ethel Cain [Crush (Stripped)] (single) 0doTgRQa7qyw5JYPfwhPcK",
+    "Stuck - Live / Big Time Rush [Ziggo Dome 2025 (Live)] (album) 2d1aGT05ik5Wz7AsNzzAS7",
+    "Leave You Alone / Jeezy, Ne-Yo [TM:103 Hustlerz Ambition (Deluxe)] (album) 5GOqOUVv7vk0jWDdNToHtA",
+    "If You Could Read My Mind (From \"Stars On 54\") / The Film Band [Música de Cine - Musicales] (album) 78ICW6vtTWVCgWawlhVU87",
+    "If You Could Read My Mind / Ultra Naté, Amber, Jocelyn Enriquez [If You Could Read My Mind] (single) 4l4s3IARxPjby8OOaRrFbg",
+    "If You Could Read My Mind / Gordon Lightfoot [If You Could Read My Mind] (album) 57ct8jKi6trntXiRV0NnXi",
+    "If You Could Read My Mind (Stars On 54 (In the Style of Ultra Nate Amber / Ameritz - Karaoke [Karaoke - In the Style of Ultra Nate] (single) 5E1Y5veuBGfNTFBfwcq6fV",
+    "If You Could Read My Mind (In the Style of Stars on 54) - Demo Vocal Version / ProSource Karaoke [If You Could Read My Mind (In the Style of Stars on 54) [Karaoke Version] - Single] (single) 5d7FINUZ4G4vpeBlgFEE7R",
+    "If You Could Read My Mind (In the Style of Stars on 54) - Instrumental Only / ProSource Karaoke [If You Could Read My Mind (In the Style of Stars on 54) [Karaoke Version] - Single] (single) 5JTzzO14RdIJAhhSCZeUPY",
+    "Unwritten / Natasha Bedingfield [Unwritten] (album) 3U5JVgI2x4rDyHGObzJfNf",
+    "Crush - Stripped / Ethel Cain [Crush (Stripped)] (single) 0doTgRQa7qyw5JYPfwhPcK",
+    "Stuck - Live / Big Time Rush [Ziggo Dome 2025 (Live)] (album) 2d1aGT05ik5Wz7AsNzzAS7",
+    "Leave You Alone / Jeezy, Ne-Yo [TM:103 Hustlerz Ambition (Deluxe)] (album) 5GOqOUVv7vk0jWDdNToHtA"
+   ]
   },
   {
    "input": "Mike Koglin - The Silence",
@@ -2136,12 +2909,42 @@
   {
    "input": "Clock - Blame it on the Boogie",
    "match": null,
-   "ov": "null"
+   "ov": "{\"artist\": \"Clock\", \"query\": \"Blame it on the Boogie Clock\", \"title\": \"Blame it on the Boogie\"}",
+   "candidates": [
+    "Blame It on the Boogie / The Jacksons [Destiny] (album) 3qI94hINNNeb4S7xQi18lS",
+    "Blame It On the Boogie - John Luongo Disco Mix / The Jacksons, John Luongo [Destiny (Expanded Version)] (album) 7pJ22W5dpEapba3pBMTXGO",
+    "Blame It on the Boogie / The Jacksons [The Essential Jacksons] (compilation) 2JPhjahxid1Y6nv6keJ3q2",
+    "Twiggy / Remi Wolf [Mud] (album) 3h7YuJtnEZbI9WtUVgogAu",
+    "Blame It on the Boogie (In the Style of Clock) [Karaoke Version] / Ameritz Digital Karaoke [Blame It on the Boogie (In the Style of Clock) [Karaoke Version] - Single] (single) 63ycgJ6rOLtJ5a4RApgVc9",
+    "Blame It on the Boogie (In the Style of Clock) [Karaoke Version] / Karaoke Backtrax Library [Sing in the Style of Pop Hits 101 (Karaoke Version)] (album) 0IrqfqUDlq65kCmBnlxOXn",
+    "Blame It On the Boogie (Karaoke Version) [Originally Performed By Clock] / Tommy Melody [Instrumentals, Vol. 137] (album) 2lwsK1fwdzqw57nhQ1AUTI",
+    "Blame It On the Boogie (Karaoke Version) [Originally Performed By Clock] / Karaoke Diamonds [Curated Karaoke, Vol. 35] (album) 6o3xWmjHnmKgIa9BstT63W",
+    "People Watching / Sam Fender [People Watching] (single) 3ZZyUf7WkhfN1JkQZZ00fI",
+    "Twiggy / Remi Wolf [Twiggy] (single) 2gbtCFGn2CKKguwx6PnQ2G",
+    "Blame It on the Boogie / The Jacksons [Destiny] (album) 3qI94hINNNeb4S7xQi18lS",
+    "Blame It On the Boogie - John Luongo Disco Mix / The Jacksons, John Luongo [Destiny (Expanded Version)] (album) 7pJ22W5dpEapba3pBMTXGO",
+    "Blame It on the Boogie / The Jacksons [The Essential Jacksons] (compilation) 2JPhjahxid1Y6nv6keJ3q2",
+    "Twiggy / Remi Wolf [Mud] (album) 3h7YuJtnEZbI9WtUVgogAu",
+    "Blame It on the Boogie (In the Style of Clock) [Karaoke Version] / Ameritz Digital Karaoke [Blame It on the Boogie (In the Style of Clock) [Karaoke Version] - Single] (single) 63ycgJ6rOLtJ5a4RApgVc9",
+    "Blame It on the Boogie (In the Style of Clock) [Karaoke Version] / Karaoke Backtrax Library [Sing in the Style of Pop Hits 101 (Karaoke Version)] (album) 0IrqfqUDlq65kCmBnlxOXn",
+    "Blame It On the Boogie (Karaoke Version) [Originally Performed By Clock] / Tommy Melody [Instrumentals, Vol. 137] (album) 2lwsK1fwdzqw57nhQ1AUTI",
+    "Blame It On the Boogie (Karaoke Version) [Originally Performed By Clock] / Karaoke Diamonds [Curated Karaoke, Vol. 35] (album) 6o3xWmjHnmKgIa9BstT63W",
+    "People Watching / Sam Fender [People Watching] (single) 3ZZyUf7WkhfN1JkQZZ00fI",
+    "Twiggy / Remi Wolf [Twiggy] (single) 2gbtCFGn2CKKguwx6PnQ2G"
+   ]
   },
   {
    "input": "Ruff Driverz presents Arrola - Dreaming",
-   "match": null,
-   "ov": "null"
+   "match": {
+    "id": "0riRZrZ047t64W8esri5a5",
+    "title": "Dreaming - Ruff Driverz Ruff Radio Edit",
+    "artists": [
+     "Ruff Driverz"
+    ],
+    "album": "Dreaming",
+    "score": 98
+   },
+   "ov": "{\"artist\": \"Ruff Driverz\", \"query\": \"Dreaming Ruff Driverz\", \"title\": \"Dreaming\"}"
   },
   {
    "input": "Sash! feat. Shannon - Move Mania",
@@ -2225,7 +3028,29 @@
   {
    "input": "Trubble - Dancing Baby (Ooga-Chaka)",
    "match": null,
-   "ov": "null"
+   "ov": "{\"artist\": \"Trubble\", \"query\": \"Dancing Baby Trubble\", \"title\": \"Dancing Baby\"}",
+   "candidates": [
+    "Dancing Baby (Ooga-Chaka) (Karaoke-Version) As Made Famous By: Trubble / Studio Group [Karaoke Dance: If You Buy This Record Your Life Will Be Better] (album) 5l8TicPIRzslIHDRTddKsg",
+    "Dancing With A Stranger (with Normani) / Sam Smith, Normani [Dancing With A Stranger (with Normani)] (single) 6Qs4SXO9dwPj5GKvVOv8Ki",
+    "Take Me Dancing (feat. SZA) / Doja Cat, SZA [Vie] (album) 3jYMt6j13zQGXfFLaO3BKv",
+    "Dancing With A Stranger (with Normani) / Sam Smith, Normani [Love Goes] (album) 3xgT3xIlFGqZjYW9QlhJWp",
+    "Dancin' - Dancing Is What To Do - TECHNO SPED UP REMIX / ViralityX, Bloomy. [Dancin' - Dancing Is What To Do (TECHNO REMIX)] (single) 61NbiaRTC0Xye7aaBNwWTC",
+    "Dancing With A Stranger / Sam Smith, Normani [Girls Night] (compilation) 6RGGjA7E7Zju6FiQGvpWZn",
+    "Dancing - Original / Lexy & K-Paul [Gassenhauer] (album) 6Fj0NVTAPPm2eGDBpPnDv1",
+    "Red Flag / The Neighbourhood [(((((ultraSOUND)))))+] (album) 5m8QBWMfWxq9F8e8uI53hp",
+    "Dancin' Party / Chubby Checker [Twistin' at the '60s Dance Hall] (single) 2Au5SU6uZTAoBuoxfNsaWR",
+    "Tumble / Henrik Vale [Tumble] (single) 1IhUCBUtsyNQ46Gd6jE3WE",
+    "Dancing Baby (Ooga-Chaka) (Karaoke-Version) As Made Famous By: Trubble / Studio Group [Karaoke Dance: If You Buy This Record Your Life Will Be Better] (album) 5l8TicPIRzslIHDRTddKsg",
+    "Dancing With A Stranger (with Normani) / Sam Smith, Normani [Dancing With A Stranger (with Normani)] (single) 6Qs4SXO9dwPj5GKvVOv8Ki",
+    "Take Me Dancing (feat. SZA) / Doja Cat, SZA [Vie] (album) 3jYMt6j13zQGXfFLaO3BKv",
+    "Dancing With A Stranger (with Normani) / Sam Smith, Normani [Love Goes] (album) 3xgT3xIlFGqZjYW9QlhJWp",
+    "Dancin' - Dancing Is What To Do - TECHNO SPED UP REMIX / ViralityX, Bloomy. [Dancin' - Dancing Is What To Do (TECHNO REMIX)] (single) 61NbiaRTC0Xye7aaBNwWTC",
+    "Dancing With A Stranger / Sam Smith, Normani [Girls Night] (compilation) 6RGGjA7E7Zju6FiQGvpWZn",
+    "Dancing - Original / Lexy & K-Paul [Gassenhauer] (album) 6Fj0NVTAPPm2eGDBpPnDv1",
+    "Red Flag / The Neighbourhood [(((((ultraSOUND)))))+] (album) 5m8QBWMfWxq9F8e8uI53hp",
+    "Dancin' Party / Chubby Checker [Twistin' at the '60s Dance Hall] (single) 2Au5SU6uZTAoBuoxfNsaWR",
+    "Tumble / Henrik Vale [Tumble] (single) 1IhUCBUtsyNQ46Gd6jE3WE"
+   ]
   },
   {
    "input": "Alda - Girls Night Out",
