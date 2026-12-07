@@ -2,45 +2,6 @@
  "name": "DaTilt Jahrescharts 2026 - Countdown 100-1",
  "matches": [
   {
-   "input": "Mette - Coming Of Age",
-   "match": {
-    "id": "1or3fuxRgB5Q9BziUmrx5D",
-    "title": "COMING OF AGE",
-    "artists": [
-     "METTE"
-    ],
-    "album": "COMING OF AGE",
-    "score": 6
-   },
-   "ov": "null"
-  },
-  {
-   "input": "Bebe Rexha - One Day",
-   "match": {
-    "id": "3xG0S7f83zPliFIy5QTF5R",
-    "title": "One Day",
-    "artists": [
-     "Bebe Rexha"
-    ],
-    "album": "DIRTY BLONDE",
-    "score": 6
-   },
-   "ov": "null"
-  },
-  {
-   "input": "Thunder Bae - Gay Alice In Wonderland",
-   "match": {
-    "id": "0q3T3Pbk4a0JoD8WG133md",
-    "title": "GAY ALICE IN WONDERLAND",
-    "artists": [
-     "Thunder Bae"
-    ],
-    "album": "GAY ALICE IN WONDERLAND",
-    "score": 6
-   },
-   "ov": "null"
-  },
-  {
    "input": "Alice Pisano - Only Girl",
    "match": {
     "id": "7g1CPq2enxhjC3L9VB6v4B",
@@ -67,19 +28,6 @@
    "ov": "null"
   },
   {
-   "input": "Elley Duhé - This Side Of Heaven",
-   "match": {
-    "id": "7a9lni5V52N8HhhD1nZgU2",
-    "title": "This Side of Heaven",
-    "artists": [
-     "Elley Duhé"
-    ],
-    "album": "Wounded Angel",
-    "score": 6
-   },
-   "ov": "null"
-  },
-  {
    "input": "Slayyyter - Gas Station",
    "match": {
     "id": "2CEMCQbU2zy5bVKTcrMDzN",
@@ -88,6 +36,19 @@
      "Slayyyter"
     ],
     "album": "WOR$T GIRL IN AMERICA",
+    "score": 6
+   },
+   "ov": "null"
+  },
+  {
+   "input": "Elley Duhé - This Side Of Heaven",
+   "match": {
+    "id": "7a9lni5V52N8HhhD1nZgU2",
+    "title": "This Side of Heaven",
+    "artists": [
+     "Elley Duhé"
+    ],
+    "album": "Wounded Angel",
     "score": 6
    },
    "ov": "null"
@@ -184,19 +145,6 @@
    "ov": "null"
   },
   {
-   "input": "ZAHIDE - Chayas & Cuzengs",
-   "match": {
-    "id": "60E2Hf6Sx8DMUOJAuW64ke",
-    "title": "Chayas & Cuzengs",
-    "artists": [
-     "ZAH1DE"
-    ],
-    "album": "Chayas & Cuzengs",
-    "score": 99
-   },
-   "ov": "{\"ids\": [\"60E2Hf6Sx8DMUOJAuW64ke\"]}"
-  },
-  {
    "input": "Leony - Way Too Late",
    "match": {
     "id": "6x6qpL0Qxi68Z0POHaIToF",
@@ -205,6 +153,33 @@
      "Leony"
     ],
     "album": "Way Too Late",
+    "score": 6
+   },
+   "ov": "null"
+  },
+  {
+   "input": "Panicbaby & Kayla Shyx - Schnee Engel",
+   "match": {
+    "id": "0orTySS5mdbRIYBJ9AdexB",
+    "title": "Schnee Engel",
+    "artists": [
+     "panicbaby",
+     "Kayla Shyx"
+    ],
+    "album": "Schnee Engel",
+    "score": 10
+   },
+   "ov": "null"
+  },
+  {
+   "input": "Natalie Jane - Sabotage",
+   "match": {
+    "id": "0tlJq6Yy3060Ypcod0Oqo7",
+    "title": "sabotage",
+    "artists": [
+     "Natalie Jane"
+    ],
+    "album": "sabotage",
     "score": 6
    },
    "ov": "null"
@@ -223,19 +198,6 @@
    "ov": "null"
   },
   {
-   "input": "Natalie Jane - Sabotage",
-   "match": {
-    "id": "0tlJq6Yy3060Ypcod0Oqo7",
-    "title": "sabotage",
-    "artists": [
-     "Natalie Jane"
-    ],
-    "album": "sabotage",
-    "score": 6
-   },
-   "ov": "null"
-  },
-  {
    "input": "Jayda G - All Day",
    "match": {
     "id": "20uABzxxuEjNVbMYgHUPa6",
@@ -244,19 +206,6 @@
      "Jayda G"
     ],
     "album": "All Day",
-    "score": 6
-   },
-   "ov": "null"
-  },
-  {
-   "input": "IDER - Horny, Grieving",
-   "match": {
-    "id": "2uvTP27swxyANQSOp2L0DH",
-    "title": "Horny, Grieving",
-    "artists": [
-     "IDER"
-    ],
-    "album": "Horny, Grieving",
     "score": 6
    },
    "ov": "null"
@@ -392,6 +341,19 @@
    "ov": "null"
   },
   {
+   "input": "Yami Safdie - Migajas",
+   "match": {
+    "id": "6X0xjArooU3ErLHpJAhx7w",
+    "title": "Migajas",
+    "artists": [
+     "Yami Safdie"
+    ],
+    "album": "Bienvenida de Soltera",
+    "score": 6
+   },
+   "ov": "null"
+  },
+  {
    "input": "Tate McRae - Housewife",
    "match": {
     "id": "2sFepQNyl1WjpROruP8bJ0",
@@ -457,6 +419,19 @@
    "ov": "null"
   },
   {
+   "input": "Ida Stein - We Go On to the Other Side",
+   "match": {
+    "id": "3Vx0mrGiPDX2VclVWRY3wi",
+    "title": "We Go On To The Other Side",
+    "artists": [
+     "Ida Stein"
+    ],
+    "album": "We Go On To The Other Side",
+    "score": 6
+   },
+   "ov": "null"
+  },
+  {
    "input": "Mollie Elizabeth - Run Rabbit",
    "match": {
     "id": "1R3Gy6oW42C8atZHSy8om4",
@@ -478,32 +453,6 @@
      "Mylène Farmer"
     ],
     "album": "ÉGRÉGORE",
-    "score": 6
-   },
-   "ov": "null"
-  },
-  {
-   "input": "Flo - Leak It",
-   "match": {
-    "id": "4dVFXgnyD7eF61QUrh1UoZ",
-    "title": "Leak It",
-    "artists": [
-     "FLO"
-    ],
-    "album": "Leak It",
-    "score": 6
-   },
-   "ov": "null"
-  },
-  {
-   "input": "Conan Gray - Vodka Cranberry",
-   "match": {
-    "id": "6Ql76QUTIXajTh9cVjrAZl",
-    "title": "Vodka Cranberry",
-    "artists": [
-     "Conan Gray"
-    ],
-    "album": "Vodka Cranberry",
     "score": 6
    },
    "ov": "null"
@@ -535,6 +484,32 @@
    "ov": "null"
   },
   {
+   "input": "Flo - Leak It",
+   "match": {
+    "id": "4dVFXgnyD7eF61QUrh1UoZ",
+    "title": "Leak It",
+    "artists": [
+     "FLO"
+    ],
+    "album": "Leak It",
+    "score": 6
+   },
+   "ov": "null"
+  },
+  {
+   "input": "Conan Gray - Vodka Cranberry",
+   "match": {
+    "id": "6Ql76QUTIXajTh9cVjrAZl",
+    "title": "Vodka Cranberry",
+    "artists": [
+     "Conan Gray"
+    ],
+    "album": "Vodka Cranberry",
+    "score": 6
+   },
+   "ov": "null"
+  },
+  {
    "input": "Sombr - Homewrecker",
    "match": {
     "id": "7tICCrK3CcyRFKza7yrR0z",
@@ -546,6 +521,19 @@
     "score": 6
    },
    "ov": "null"
+  },
+  {
+   "input": "ZAH1DE - Chayas & Cuzengs",
+   "match": {
+    "id": "60E2Hf6Sx8DMUOJAuW64ke",
+    "title": "Chayas & Cuzengs",
+    "artists": [
+     "ZAH1DE"
+    ],
+    "album": "Chayas & Cuzengs",
+    "score": 99
+   },
+   "ov": "{\"ids\": [\"60E2Hf6Sx8DMUOJAuW64ke\"]}"
   },
   {
    "input": "Daniela Garsal & D3llano - Me Gustan Los 2",
@@ -615,19 +603,6 @@
    "ov": "null"
   },
   {
-   "input": "Sophia Stel - I Do",
-   "match": {
-    "id": "6AnJfenC96esArXnbqrGht",
-    "title": "I Do",
-    "artists": [
-     "Sophia Stel"
-    ],
-    "album": "the greatest album of all time",
-    "score": 6
-   },
-   "ov": "null"
-  },
-  {
    "input": "Angelina Mango & Marco Mengoni - Canto D'Amore",
    "match": {
     "id": "3JjyzXQ07ODREBhJknQgLS",
@@ -642,14 +617,14 @@
    "ov": "null"
   },
   {
-   "input": "IVE - Looks Can Kill",
+   "input": "Sophia Stel - I Do",
    "match": {
-    "id": "79kqYxIkS29va2I9AeL9ak",
-    "title": "Looks Can Kill",
+    "id": "6AnJfenC96esArXnbqrGht",
+    "title": "I Do",
     "artists": [
-     "IVE"
+     "Sophia Stel"
     ],
-    "album": "Looks Can Kill",
+    "album": "the greatest album of all time",
     "score": 6
    },
    "ov": "null"
@@ -663,6 +638,19 @@
      "Isabel LaRosa"
     ],
     "album": "Promising Young Woman",
+    "score": 6
+   },
+   "ov": "null"
+  },
+  {
+   "input": "IDER - Horny, Grieving",
+   "match": {
+    "id": "2uvTP27swxyANQSOp2L0DH",
+    "title": "Horny, Grieving",
+    "artists": [
+     "IDER"
+    ],
+    "album": "Horny, Grieving",
     "score": 6
    },
    "ov": "null"
@@ -689,6 +677,19 @@
      "Cobrah"
     ],
     "album": "Torn",
+    "score": 6
+   },
+   "ov": "null"
+  },
+  {
+   "input": "IVE - Looks Can Kill",
+   "match": {
+    "id": "79kqYxIkS29va2I9AeL9ak",
+    "title": "Looks Can Kill",
+    "artists": [
+     "IVE"
+    ],
+    "album": "Looks Can Kill",
     "score": 6
    },
    "ov": "null"
@@ -755,19 +756,6 @@
      "Kasabian"
     ],
     "album": "Release The Pressure",
-    "score": 10
-   },
-   "ov": "null"
-  },
-  {
-   "input": "Haute & Freddy - Film Noir",
-   "match": {
-    "id": "7DjfpeQoZzZv2DUe0kHaLT",
-    "title": "Film Noir",
-    "artists": [
-     "Haute & Freddy"
-    ],
-    "album": "Film Noir",
     "score": 10
    },
    "ov": "null"
@@ -878,6 +866,19 @@
    "ov": "null"
   },
   {
+   "input": "Haute & Freddy - Film Noir",
+   "match": {
+    "id": "7DjfpeQoZzZv2DUe0kHaLT",
+    "title": "Film Noir",
+    "artists": [
+     "Haute & Freddy"
+    ],
+    "album": "Film Noir",
+    "score": 10
+   },
+   "ov": "null"
+  },
+  {
    "input": "Livka - Poza Tobą Nic",
    "match": {
     "id": "4fxmxMlrViwVyolXZJUJ8Z",
@@ -899,19 +900,6 @@
      "Wasia Project"
     ],
     "album": "Nocturne",
-    "score": 6
-   },
-   "ov": "null"
-  },
-  {
-   "input": "Cobrah - Touch of an Angel",
-   "match": {
-    "id": "68EONb3R2tW8LyJrmZh40n",
-    "title": "Touch of an Angel",
-    "artists": [
-     "Cobrah"
-    ],
-    "album": "Torn - Apart",
     "score": 6
    },
    "ov": "null"
@@ -982,19 +970,6 @@
    "ov": "null"
   },
   {
-   "input": "Judeline - La Falda",
-   "match": {
-    "id": "3RskBcs0Iu92bHl4KmRryd",
-    "title": "La Falda",
-    "artists": [
-     "Judeline"
-    ],
-    "album": "La Falda",
-    "score": 6
-   },
-   "ov": "null"
-  },
-  {
    "input": "Adéla - Nicole Kidman",
    "match": {
     "id": "70cHKK8bHAfJrOGVnfRG9J",
@@ -1029,19 +1004,6 @@
      "Kesha"
     ],
     "album": "ORIGAMI!",
-    "score": 6
-   },
-   "ov": "null"
-  },
-  {
-   "input": "Noé Preszow - Soleil secret",
-   "match": {
-    "id": "3I4I2AZNtlEtcQAfdTTAJb",
-    "title": "Soleil secret",
-    "artists": [
-     "Noé Preszow"
-    ],
-    "album": "Soleil secret",
     "score": 6
    },
    "ov": "null"
@@ -1088,6 +1050,19 @@
    "ov": "null"
   },
   {
+   "input": "Cobrah - Touch of an Angel",
+   "match": {
+    "id": "68EONb3R2tW8LyJrmZh40n",
+    "title": "Touch of an Angel",
+    "artists": [
+     "Cobrah"
+    ],
+    "album": "Torn - Apart",
+    "score": 6
+   },
+   "ov": "null"
+  },
+  {
    "input": "Angie - Signorina",
    "match": {
     "id": "4NPcvlxpwtX7BN6KnUV87a",
@@ -1096,6 +1071,19 @@
      "Angie"
     ],
     "album": "Signorina",
+    "score": 6
+   },
+   "ov": "null"
+  },
+  {
+   "input": "Noé Preszow - Soleil secret",
+   "match": {
+    "id": "3I4I2AZNtlEtcQAfdTTAJb",
+    "title": "Soleil secret",
+    "artists": [
+     "Noé Preszow"
+    ],
+    "album": "Soleil secret",
     "score": 6
    },
    "ov": "null"
@@ -1161,6 +1149,19 @@
      "Isabel LaRosa"
     ],
     "album": "Hallucination",
+    "score": 6
+   },
+   "ov": "null"
+  },
+  {
+   "input": "Judeline - La falda",
+   "match": {
+    "id": "3RskBcs0Iu92bHl4KmRryd",
+    "title": "La Falda",
+    "artists": [
+     "Judeline"
+    ],
+    "album": "La Falda",
     "score": 6
    },
    "ov": "null"
