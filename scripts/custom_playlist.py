@@ -306,17 +306,23 @@ for lst in sorted(glob.glob("data/custom/lists/*.txt")):
         cdata = json.load(open(candf, encoding="utf-8")) if candf.exists() else {}
         todo = [l for l in lines if l not in cdata][:110]
         print(f"{base}: Probe {len(todo)} von {len(lines)} Zeilen (noch offen: {len([l for l in lines if l not in cdata])})")
+        limited = False
         for l in todo:
             main, mains, feats, title = parse(l)
             wanted = norm(mains[0])
             seen = {}
+            ok_calls = 0
             for v in title_variants(title)[:2]:
                 for q in (f'track:"{v}" artist:"{mains[0]}"', f"{v} {mains[0]}", f'track:"{v}" artist:"{mains[0]}" year:1999-2001'):
-                    time.sleep(0.5)
+                    time.sleep(1.0)
                     s, r = call("https://api.spotify.com/v1/search?" + urllib.parse.urlencode(
                         {"q": q, "type": "track", "limit": 10, "market": "from_token"}), token=tok)
+                    if s == 429:
+                        limited = True
+                        break
                     if s != 200:
                         continue
+                    ok_calls += 1
                     for it in r.get("tracks", {}).get("items", []) or []:
                         if not it or not it.get("id") or it["id"] in seen:
                             continue
@@ -327,6 +333,11 @@ for lst in sorted(glob.glob("data/custom/lists/*.txt")):
                         seen[it["id"]] = {"id": it["id"], "title": it["name"], "artists": [a["name"] for a in it["artists"]],
                                           "album": alb.get("name"), "type": alb.get("album_type"),
                                           "date": alb.get("release_date"), "dur": round(it.get("duration_ms", 0) / 1000)}
+                if limited:
+                    break
+            if limited or ok_calls == 0:
+                print("RATE-LIMIT/FEHLER bei", l, "- Lauf beendet")
+                break
             cdata[l] = list(seen.values())[:40]
             print(("CAND" if seen else "NONE"), l, len(seen))
         json.dump(cdata, open(candf, "w", encoding="utf-8"), ensure_ascii=False, indent=0)
