@@ -300,6 +300,37 @@ for lst in sorted(glob.glob("data/custom/lists/*.txt")):
     if lines and lines[0].startswith("# name:"):
         name = lines[0][len("# name:"):].strip()
         lines = lines[1:]
+    if os.path.exists(f"data/custom/lists/{base}.probe"):
+        # Probe-Modus: pro Zeile alle plausiblen Spotify-Kandidaten (Titel, Album, Jahr, Dauer) sammeln, um Versionen gezielt zu waehlen.
+        candf = pathlib.Path(f"data/custom/results/{base}.candidates.json")
+        cdata = json.load(open(candf, encoding="utf-8")) if candf.exists() else {}
+        todo = [l for l in lines if l not in cdata][:110]
+        print(f"{base}: Probe {len(todo)} von {len(lines)} Zeilen (noch offen: {len([l for l in lines if l not in cdata])})")
+        for l in todo:
+            main, mains, feats, title = parse(l)
+            wanted = norm(mains[0])
+            seen = {}
+            for v in title_variants(title)[:2]:
+                for q in (f'track:"{v}" artist:"{mains[0]}"', f"{v} {mains[0]}", f'track:"{v}" artist:"{mains[0]}" year:1999-2001'):
+                    time.sleep(0.5)
+                    s, r = call("https://api.spotify.com/v1/search?" + urllib.parse.urlencode(
+                        {"q": q, "type": "track", "limit": 10, "market": "from_token"}), token=tok)
+                    if s != 200:
+                        continue
+                    for it in r.get("tracks", {}).get("items", []) or []:
+                        if not it or not it.get("id") or it["id"] in seen:
+                            continue
+                        names = [norm(a["name"]) for a in it["artists"]]
+                        if not any(wanted and (wanted in n or n in wanted) for n in names):
+                            continue
+                        alb = it.get("album") or {}
+                        seen[it["id"]] = {"id": it["id"], "title": it["name"], "artists": [a["name"] for a in it["artists"]],
+                                          "album": alb.get("name"), "type": alb.get("album_type"),
+                                          "date": alb.get("release_date"), "dur": round(it.get("duration_ms", 0) / 1000)}
+            cdata[l] = list(seen.values())[:40]
+            print(("CAND" if seen else "NONE"), l, len(seen))
+        json.dump(cdata, open(candf, "w", encoding="utf-8"), ensure_ascii=False, indent=0)
+        continue
     old = {}
     if resf.exists():
         old = {e["input"]: e for e in json.load(open(resf, encoding="utf-8"))["matches"]}
