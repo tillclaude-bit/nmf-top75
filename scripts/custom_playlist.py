@@ -440,4 +440,29 @@ for lst in sorted(glob.glob("data/custom/lists/*.txt")):
             info.update({"tracks_added": len(ids), "tracks_reported": tot, "ids_sha": sig})
             json.dump(info, open(plf, "w", encoding="utf-8"), indent=1)
             print("PLAYLIST aktualisiert", info)
+    if os.path.exists(f"data/custom/lists/{base}.dump") and plf.exists():
+        # Dump-Modus: aktuellen Inhalt der Playlist (z. B. nach manuellen Aenderungen) in NAME.current.json schreiben.
+        pid = json.load(open(plf, encoding="utf-8"))["id"]
+        cur, off = [], 0
+        while True:
+            for ep in ("items", "tracks"):
+                s, r = call(f"https://api.spotify.com/v1/playlists/{pid}/{ep}?limit=50&offset={off}", token=tok)
+                print("dump", off, ep, s, "" if s < 300 else r)
+                if s < 300:
+                    break
+            else:
+                break
+            rows = r.get("items", []) if isinstance(r, dict) else []
+            for it in rows:
+                t = it.get("track") or it.get("item") or {}
+                if not t:
+                    continue
+                alb = t.get("album") or {}
+                cur.append({"id": t.get("id"), "title": t.get("name"), "artists": [a["name"] for a in t.get("artists", [])],
+                            "album": alb.get("name"), "date": alb.get("release_date"), "dur": (t.get("duration_ms") or 0) // 1000})
+            if not rows or not r.get("next"):
+                break
+            off += 50
+        json.dump(cur, open(f"data/custom/results/{base}.current.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+        print("DUMP", base, len(cur))
 print("API-Fehler:", ERRS)
